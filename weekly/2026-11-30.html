@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>本周 AI · 2026-11-30(第 13 期)</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>本周 AI · 2026-11-30(第 13 期)</h1>
+<blockquote class="quote">覆盖 11-24 ~ 11-30 · 读了 2 份日报共 13 条(11-26 / 11-27 / 11-28 / 11-29 / 11-30 连续漏跑) · 够格的 6 条进来了 三条口径说明: 1. <strong>本期窗口内只有 2 份日报,低于 3 份的下限。</strong> 按规矩该放宽到 14 天,<strong>放宽后确实能凑到 6 份(11-17 / 11-18 / 11-19 / 11-20 / 11-24 / 11-25),但前四份上两期周报已经逐条处理完了</strong>——回头再收一遍是重复不是补料。所以本期实际素材就是 11-24 和 11-25 这两天的 13 条,<strong>写不满就少写</strong>。唯一的例外是 Inkling 2 Mini:它 11-20 发布但只出现在 11-24 的日报里,上期周报没见过它,算新料。 2. <strong>联网核实通道本期仍然不可用</strong>(WebFetch 的摘要模型 403,curl 未获授权)。所以下文所有热度数字<strong>一律是日报当天记录的值</strong>,并标了记录日期。没有我编的数。 3. 11-24 的日报比上期周报晚一分钟生成,<strong>上期没读到它</strong>。所以本期把 11-24 当新料处理,不算回头收。</blockquote>
+<div class="lede"><strong>这周真正的那件事</strong>:上期的主线是「产出翻倍、过审没翻倍,瓶颈卡在人要签字那一道」。这周这条线上<strong>同时来了一个解法和一张账单</strong>。解法是 Anthropic 的 Claude Ship——三个 agent 从评审做到批准,其中 <strong>Claude Approvals 读一份 <code>.claude/approvals.yml</code> 策略文件,够条件就自己签字</strong>,纯文档改动可以完全不经人手。账单是 CloudBees 问欧洲 450 位 IT 负责人问出来的:<strong>71% 说开发变快了,只有 44% 说交付变便宜了;34% 的人说每省下一小时写代码,就要花一小时以上去审查生成的代码;而只有 38% 的公司把「审查时间」算进了 AI 的成本,51% 对构建失败、线上事故、事故响应、回滚这四项一个都没算</strong>。两件事放一起看才是完整的一句话:<strong>业界正在用「让 AI 自己批」来解决「人批不过来」,而大多数公司连「人批不过来」这件事花了多少钱都还没记进账本</strong>——你要是现在就能把审查工时、返工量、事故率量出来,你在 2027 年那波 ROI 问责里是有话语权的少数人。素材不足的一周,但这条线本身不含糊。</div>
+</div><nav class="daynav"><a href="2026-11-24.html">← 上一期</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-本周热点">本周热点</h2>
+<h3 id="签字权往前挪了一格而成本账本还缺三栏">签字权往前挪了一格,而成本账本还缺三栏</h3>
+<p><strong><a href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/" target="_blank" rel="noopener noreferrer">Claude Ship:三个 agent 把 PR 从评审做到批准,其中一个能自己签字</a></strong></p>
+<ul class="list"><li><strong>发生了什么</strong>:11-23 发布,Code Review 正式版,另两个公测。三件事分三个 agent:<strong>Code Review</strong> 找逻辑错误、安全漏洞和漏掉的边界,按严重度做成行内评论;<strong>PR Steward</strong> 盯失败的 CI、合并冲突和评审意见并自己推修复 commit,<strong>它被设计成不能批准、不能合并</strong>,用 <code>@claude</code> 指挥、<code>@claude stop</code> 叫停;<strong>Claude Approvals</strong> 读 <code>.claude/approvals.yml</code>,按策略决定能不能自己批——比如计费服务仍要求作者之外两人审、其中一人必须来自支付团队,一般代码在 Claude 评审干净的前提下人类审批降到一人,<strong>纯文档改动 Claude 自己批</strong>。Anthropic 自己的说法是「一个更聪明的 CODEOWNERS」。合不合得进去<strong>最终仍由 GitHub 分支保护规则说了算</strong>,这条边界没被动。</li><li><strong>凭什么算热点</strong>:<strong>结构性是唯一也是足够硬的那条</strong>——上期两份独立数据刚把瓶颈定位在「人签字」这一道(哈佛 655 家公司遥测:评审生产率 -7.0%;Anthropic OSS Scanner:29,439 个发现只有 516 个修到上游),这周就有产品直接去动那一道的权限分配,<strong>而且动的方式是「把审批规则写成可版本化的策略文件」,不是「加一个更强的评审模型」</strong>。多源成立:TechCrunch 11-23 独家 + Anthropic 官方文档与 FAQ + 社区 changelog 追踪器。<strong>反过来的证据我也原样给你</strong>:HN 官方公告帖 <strong>5 分 0 评论</strong>(11-24 记录),评论区唯一的点是「自动批准的代码没人读过」;<strong>效果数据全部为 Anthropic 自述</strong>(6→9 月合并 PR 翻倍、revert 降 40%+、带实质意见的 PR 从 16% 涨到 54%、平均评审轮次 2.08 → 1.32);<strong>官方 FAQ 自己写了「会用 AI,可能漏掉 bug、安全漏洞或其他问题」</strong>。</li><li><strong>你该不该动手</strong>:<span class="verdict soon">排进这个月</span>,但要动的是<strong>策略文件,不是工具</strong>。真正值钱的产出是「你们团队哪些路径的改动可以降到一人审、哪些必须两人、哪些永远不许自动批」——这份清单你写出来了,<strong>用不用 Anthropic 的产品都成立</strong>,它就是一份带条件分支的 CODEOWNERS。三个必须先知道的约束:① Claude Approvals 只走 Team / Enterprise 计划的 GitHub 仓库;② <strong>Approvals 没有基础费,但分类器本身烧 token,而且策略里只要触发 Code Review 就是一次付费评审——哪怕你设成只观察不动手</strong>,所以「先开观察模式跑两周」这个习惯动作在这里是要花钱的,预算要先报;③ 个人付费计划能用的只有 Claude Code 里的 <code>/ship</code>(提交、推送、开 PR、评审、啃反馈,<strong>合并仍然你自己点</strong>),要求 Claude Code v2.1.330+ / GitHub CLI 2.63+ / git 2.38+,<strong>会话要一直开着、电脑不能睡</strong>,另外<strong>你自己定义的 <code>ship</code> / <code>ship-local</code> / <code>steward</code> 同名 skill 会被内置的顶掉</strong>。符合条件的 Enterprise 可在 2027-01-15 前领至少 $10,000 促销额度,<strong>领了 30 天内要用掉</strong>。</li></ul>
+<p><strong><a href="https://www.globenewswire.com/news-release/2026/11/24/3409197/0/en/new-study-from-cloudbees-the-state-of-code-abundance-2026-the-europe-edition.html" target="_blank" rel="noopener noreferrer">CloudBees 问了欧洲 450 位 IT 负责人:71% 说开发变快了,只有 44% 说交付变便宜了</a></strong></p>
+<ul class="list"><li><strong>发生了什么</strong>:11-24 发布的 State of Code Abundance 2026 欧洲版。最该记住的一个比例:<strong>34% 的人说每省下一小时写代码,就要花一小时以上去审查生成的代码</strong>;另有 <strong>52%</strong> 说引入 AI 工具后<strong>修复缺陷代码的成本反而上升了</strong>。成本根本没算全是这份报告的核心:83% 把 license 算进成本、52% 算云基础设施,但<strong>只有 38% 把开发者的审查时间算进去、31% 算返工,51% 对构建失败、线上事故、事故响应、回滚这四项一个都没算</strong>。还有两个数直接指向明年:<strong>69% 预计董事会会在 2027 年底前要求拿出 AI 的 ROI 证明,但只有 43% 有信心拿得出来</strong>;<strong>22% 的公司一年在 AI 编码工具上花 €100 万以上</strong>。</li><li><strong>凭什么算热点</strong>:<strong>跨期持续性 + 多源,是我收它的全部理由,单看它自己不够格。</strong> 这是三周内第三份指向同一结论的独立数据,三份的方法论互不重叠:哈佛那份是 655 家公司、720,542 名工程师、约 3 亿条工作事件的<strong>遥测</strong>(11-17 HN 211 分);Anthropic OSS Scanner 那份是一条<strong>流水线的真实漏斗</strong>(29,439 → 6,157 → 516);这份是 450 位德/法/英 IT 与软件交付负责人(每国 150,经理级以上,61% 来自 1000 人以上公司)的<strong>问卷</strong>。遥测、漏斗、问卷三种口径说同一句话,这个结论可以当事实用了。结构性在于它给出了前两份没有的那一面:<strong>不是「AI 没提效」,是「提效的收益被转移到了一个没人记账的科目里」</strong>。<strong>利益披露要写在脸上</strong>:甲方 CloudBees 自己卖软件交付平台,执行方 TrendCandy,2026-10 采集——<strong>它有动机把「交付环节没打通」说得严重</strong>,所以我只引它的分项比例,不引它的结论。</li><li><strong>你该不该动手</strong>:<span class="verdict soon">排进这个月</span>,而且这条和上期那个动作是配套的两半,别只做一半。上期让你量的是<strong>产出面</strong>三个数(近半年 PR 数、合入后 revert / hotfix 数、Jira 真正 close 的 issue 数);这期让你量的是<strong>成本面</strong>三栏,照 CloudBees 的口径抠:<strong>(a) 审查 AI 代码的工时</strong>(从 PR 的 review 时间戳里算,不要问人估);<strong>(b) 返工量</strong>(同一个 PR 被要求修改的轮次);<strong>(c) 这半年里有几次线上事故、回滚或构建失败能追到 AI 写的那段代码上</strong>。做完你手上会有一张六个数的表。<strong>最后一句是这条真正的价值所在</strong>:报告指出 ROI 评估结果<strong>随职级分裂</strong>——领导层看到的是使用率、license 数和速度,离代码近的人看到的是审查、返工和事故。<strong>你在汇报里说哪一侧的数字,决定了你说的话有没有人信</strong>;而 69% vs 43% 那个缺口,就是明年「能把这六个数拿出来的人」的议价空间。</li></ul>
+<h3 id="这周两个补丁难的不是升级是找出grep-不到的那一份">这周两个补丁,难的不是升级,是找出「grep 不到的那一份」</h3>
+<p><strong><a href="https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html" target="_blank" rel="noopener noreferrer">GPGME 一个双重释放洞影响几乎所有邮件客户端:一把超长 user ID 的 OpenPGP 公钥就够了</a></strong></p>
+<ul class="list"><li><strong>发生了什么</strong>:CVE-2026-129975(GnuPG 工单 T8557),<strong>官方不排除 RCE</strong>。触发条件低到离谱:一把 user ID 异常长、精心构造的 OpenPGP 公钥,走到 <code>read_status()</code> 和 <code>read_colon_line()</code> 这两个读 GnuPG 状态行和 key listing 的函数里,就能打成双重释放——<strong>别人给你发一封带附件公钥的邮件就进入射程</strong>。影响面是<strong>所有 2.3.0 以前的 GPGME,动态库、Windows DLL、静态链接都算</strong>:大多数邮件客户端、很多 XMPP 客户端、Samba,以及 GnuPG 自家的 Gpg4win、GnuPG Desktop、GnuPG VS-Desktop,Flatpak 也中。</li><li><strong>凭什么算热点</strong>:<strong>强制性顶格</strong>——免交互前置、官方不排除 RCE、影响面覆盖「所有装了邮件客户端的机器」。采用度:<strong>HN 247 分</strong>(11-24 记录)。多源:GitLab 的 Johan Carlsson 发现并于 11-12 通报 GnuPG、GnuPG 自己的 advisory、Debian 走 DSA-6646-1(trixie)/ DLA-4924-1(bookworm)。还有一个时间线细节值得记:<strong>原定 11-25 协同披露,因为 Ruby2Shell 被 GitLab 提前公开而改到了 11-20</strong>——也就是说这个洞比计划早七天进入公众视野。<strong>诚实的另一面</strong>:截至 11-22 无在野利用、未进 CISA KEV、无公开 PoC,<strong>GnuPG 没发 CVSS</strong>。</li><li><strong>你该不该动手</strong>:<span class="verdict go">立刻试</span>,今天就做。升 GPGME <strong>2.3.1</strong>(11-19)或旧线 <strong>1.24.4</strong>(11-20),Gpg4win 升 <strong>5.1.2</strong>;advisory 附了能干净打到旧版本上的 patch,改不动大版本的直接打 patch。<strong>但升级本身是这条里最容易的一步,真正的活在后面</strong>:<code>apt list --installed | grep gpgme</code> 看到的那一份不是全部,<strong>你要查的是「别的软件里静态链进去的那一份」</strong>——邮件客户端、XMPP 客户端、Samba、各种桌面发行包、Flatpak 都可能自带。这和下面 Grafana 那条是同一个毛病的两种形态:<strong>你的补丁流程是按「包名」组织的,而这两个洞都藏在包名之外</strong>。</li></ul>
+<p><strong><a href="https://github.com/grafana/grafana/releases/tag/v13.3.2" target="_blank" rel="noopener noreferrer">Grafana 一口气发五个补丁版本,修的三个 CVE 到现在还查不到描述</a></strong></p>
+<ul class="list"><li><strong>发生了什么</strong>:11-24 UTC 17:47~17:58 连发五个版本:12.4.x → <strong>12.4.16</strong>、13.0.x → <strong>13.0.14</strong>、13.1.x → <strong>13.1.11</strong>、13.2.x → <strong>13.2.7</strong>、13.3.x → <strong>13.3.2</strong>。三个 CVE 是 <strong>CVE-2026-107561 / CVE-2026-88960 / CVE-2026-88943</strong>,13.3.2 只带前两个(快照那个在 13.3.1 已修),其余四条分支三个都带。<strong>怪在于 release notes 的 Security 段落只列了 CVE 编号、没有任何描述</strong>,Grafana 安全公告页和 GitHub Advisory Database 当时都查不到这三个 ID——<strong>CVE.org 上三个 ID 全是 <code>CVE_RECORD_DNE</code></strong>。有人去读代码了:跟帖分析认为 CVE-2026-88943「大概是那个快照删除权限检查绕过」(影响 12.4 到 13.2),而登录侧的结论更刺眼——<strong>在这次发布之前,能访问到 <code>/login</code> 就足以击穿一道隔离边界</strong>。</li><li><strong>凭什么算热点</strong>:强制性(五条分支全要升,自建 Grafana 的基本都中)+ 采用度(<strong>HN 约 117 分、当日峰值 #3</strong>,11-25 记录,帖子 <a href="https://news.ycombinator.com/item?id=50633159" target="_blank" rel="noopener noreferrer">50633159</a>)+ 多源(另有一篇读代码的跟帖 <a href="https://news.ycombinator.com/item?id=50634269" target="_blank" rel="noopener noreferrer">50634269</a>,<strong>Red Hat 同步发了 RHSA-2026:83544</strong>)。顺带一个工程教训,这才是我把它收进来而不是丢进速览的原因:<strong>没有描述就没有 CVSS 分数,而很多组织的打补丁排期是按分数排的——这批补丁会在你的流程里被自动排到最后面</strong>。另外因为 Grafana 是 AGPL,修复代码公开但<strong>安全补丁在私有分支准备、发布时才合入</strong>,所以没有 PR 可读,只能 diff release commit。</li><li><strong>你该不该动手</strong>:<span class="verdict go">立刻试</span>,而且<strong>别等 CVSS</strong>——这正是这条的要点。自建 Grafana 的今天就按分支升到上面那五个版本之一。如果你的补丁流程是「按 CVSS ≥ 7.0 才进本周窗口」,<strong>这批会被漏掉,因为它们根本没有分数</strong>。可以顺手改一条流程规则:<strong>「上游在同一分钟内连发五个分支的补丁版本」本身就是一个独立于分数的升级信号</strong>——厂商肯花力气给五条维护分支同时回合,优先级不会低。来不及升的,先确认你的 Grafana <code>/login</code> 页没有暴露在公网上。</li></ul>
+<h3 id="2027-02-01google-把-mcp-从一种接法变成唯一合规通道">2027-02-01:Google 把 MCP 从一种接法变成唯一合规通道</h3>
+<p><strong><a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html" target="_blank" rel="noopener noreferrer">Google Workspace 的 MCP server 和 <code>gws</code> CLI 转正,并给 agent 划了一条强制通道</a></strong></p>
+<ul class="list"><li><strong>发生了什么</strong>:11-24 公告。两条路:云端 / Web agent 连 Google 托管的 MCP server,端点形如 <code>https://gmailmcp.googleapis.com/mcp/v1</code>、<code>https://drivemcp.googleapis.com/mcp/v1</code>、<code>https://calendarmcp.googleapis.com/mcp/v1</code>,覆盖 Gmail、Drive、Docs、Sheets、Slides、Calendar、Chat、Tasks(Keep 待出);本地 agent 和终端流程用 CLI,<code>npm install -g @googleworkspace/cli</code>,输出结构化 JSON、走 scoped OAuth。<strong>真正要记的那条是新的 Workspace AI Tools Addendum:AI agent 必须走 MCP server 或 CLI,不能再用现有 REST API,2027-02-01 开始技术层面强制。</strong> 管理员侧同步上了一堆闸:外部 AI 工具 / MCP server / CLI / API 的访问授权、human-in-the-loop 确认规则、agent 审计日志(Security &gt; API Controls),并且 <strong>MCP server 和 CLI 在 agent 发邮件、改 Drive 共享设置、批量编辑之前会强制要用户确认</strong>。</li><li><strong>凭什么算热点</strong>:<strong>强制性 + 结构性,两条都顶格,而且这条的证据形态跟别的不一样——它不需要热度,它是一个有日期的 deadline。</strong> 强制性:<strong>2027-02-01 技术层面强制</strong>,手上有跑在 Workspace REST API 上的 agent 的,这是排期起点,不是建议。结构性:<strong>这是第一次有大平台把 MCP 从「一种可选接法」升级成「agent 的唯一合规通道」</strong>——不是又一个 MCP server 发布,是接入协议的准入资格变了,而且配套的强制确认和审计日志说明 Google 把「agent 是一类需要单独治理的调用方」这件事写进了合同。<strong>诚实说明</strong>:这条<strong>只有官方博客单源</strong>,没有第三方报道和任何采用度数字;我收它是因为强制性和结构性这两条独立成立,不靠热度。同日 Google Cloud 还发了 Agent Gateway,方向一致。</li><li><strong>你该不该动手</strong>:<span class="verdict soon">排进这个月</span>,但分成一个盘点和一个试用,盘点更急。<strong>盘点</strong>:grep 你们代码里所有调 Gmail / Drive / Docs / Sheets / Calendar / Chat / Tasks REST API 的地方,<strong>筛出其中「由 AI agent 触发」的那部分</strong>——这是唯一受约束的部分,人工触发的集成不受影响,别把整个迁移盘子算大了吓自己。距离 2027-02-01 还有两个月,按一个季度排。<strong>试用</strong>:<code>gws mcp</code> 是最实用的那个开关,它把 CLI 本身变成一个 MCP 端点,<code>gws mcp -s drive,gmail,calendar</code> 直接在 stdio 上起一个 server,<strong>Claude Code、Claude Desktop、VS Code、Cursor 连上就能用,不用自己写 glue</strong>——这是今天十分钟能验完的事。还有一条要提前跟团队说清楚:<strong>强制确认是在 MCP/CLI 这一层做的</strong>,你原来那些「agent 自动发周报邮件」的流程,迁过去之后会多一次人工点击,<strong>这是设计,不是 bug</strong>。</li></ul>
+<h3 id="100b-以下的本地模型换了天花板但-hn-的实测和官方博客不是一个故事">100B 以下的本地模型换了天花板,但 HN 的实测和官方博客不是一个故事</h3>
+<p><strong><a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener noreferrer">Inkling 2 Mini 开权重:26.4B、Apache 2.0、32G 内存的 MacBook 就能跑</a></strong></p>
+<ul class="list"><li><strong>发生了什么</strong>:11-20 发布,<strong>约 20GB checkpoint</strong>,塞得进 32G 内存的 MacBook 或单台 NVIDIA DGX Spark。权重在 Hugging Face <code>thinkingmachines/Inkling-2-Mini</code>,<strong>公开不设门禁、Apache 2.0</strong>,另放了一个支持可变循环次数的研究版。架构是 26.4B 总参、标称激活 3.4B 的 MoE,24 层分四块,<strong>中间两块(第 6~17 层)用同一份权重跑三遍</strong>,每 token 共 48 次层访问、约 5.4B 等效激活参数;多数权重 NVFP4,最后四层 MXFP8,收文本和图像,上下文 1M。分数:<strong>100B 以下开源权重里领跑</strong> DeepSWE v1.1(48.2%)、SWE-bench Pro v2 Hard(77.9%)、Vals Index v2.2(46.5%),SWE-bench Verified 79.2%。</li><li><strong>凭什么算热点</strong>:四条证据,<strong>但最值钱的是第三条</strong>。① <strong>持续性</strong>:承接 11-15 的 Inkling 2 Small,<strong>而且它正好是上上期(11-17)我把 Small 放进「没收的」时给出的那个条件的答案</strong>——当时不收的唯一理由是「主 checkpoint 393.5 GB,绝大多数人动不了手」,这次 20GB。② <strong>采用度</strong>:HN 主帖 <a href="https://news.ycombinator.com/item?id=50581260" target="_blank" rel="noopener noreferrer">50581260</a>,另一帖「Inkling-2-Mini in 5.4 GB Memory」<strong>572 分 136 评论</strong>(11-24 记录)。③ <strong>真人用过,而且结论和官方博客相反</strong>:有人实测<strong>只有 18 tps、表现像一个同体量的 dense 模型</strong>;<strong>循环省的是内存容量,不是吞吐——它要的内存带宽更多,而且循环层各遍不共享 KV,KV cache 反而变大</strong>;还有人试过给已经训好的模型事后加循环(×2、×4),<strong>只多花算力、能力没涨,结论是循环必须一开始就训进去</strong>;另有人在 Mac Mini 上撞到工具调用失控(3 小时 180+ 次)。④ <strong>可得性量级</strong>:无门禁 Apache 2.0 + 能在笔记本上跑 + sub-100B agentic coding 第一,三个条件同时成立,这是「纯模型发布不收」规则里明确的例外。</li><li><strong>你该不该动手</strong>:<strong>立刻试,但先把期望值定在正确的位置。</strong> 它值得你花一个下午的理由不是「省钱替代主力」——<strong>18 tps 做不了交互式 coding agent</strong>,算完就知道:一次几千 token 的回复要你等几分钟。它的真实用途是<strong>离线和涉密场景的兜底</strong>:断网的飞机上、不能把代码发出去的仓库、或者你想在本地跑一批不着急的批处理评审。有 32G 以上内存的 Mac 直接上:SGLang / vLLM / Ollama / Unsloth / NVIDIA Dynamo 都支持,Unsloth 有 GGUF,<strong>llama.cpp 要等那个加循环架构支持的 PR,别白试</strong>。另外两个坑先知道:<strong>跑之前把工具调用次数设上限</strong>(那个 3 小时 180+ 次的案例),以及<strong>别拿「5.4」当内存需求</strong>——那是等效激活参数(B)不是 GB,HN 上不少人看错了,实际 checkpoint 约 20GB。顺带提一句本周的同类动作:智谱 GLM-5.4 也在同一周放了个 Loop Transformer(28 层跑两遍、750B),<strong>但它没开权重也没开按量 API,动不了手,见下面「没收的」</strong>。</li></ul>
+<h2 id="-上周跟踪">上周跟踪</h2>
+<ul class="list"><li><strong>哈佛论文:AI 让代码涨 44%、PR 涨 35.7%,解决的 issue 只涨 13.7%</strong> — <strong>涨了</strong>。本周 CloudBees 欧洲版是第三份同向独立数据,三种方法论(遥测 / 漏斗 / 问卷)说同一句话,这个结论现在可以当事实引用。</li><li><strong>Anthropic OSS Scanner:29,439 个发现只修到上游 516 个(1.75%)</strong> — <strong>没下文</strong>,本周两份日报零提及,无第三方复核。</li><li><strong>Claude Code 团队的验证工程配置(<code>REVIEW.md</code> 从 base 分支读、清单按 diff 裁剪)</strong> — <strong>涨了,而且是以产品形态涨的</strong>。本周 Claude Ship 的 <code>.claude/approvals.yml</code> 就是同一队把「评审规则可版本化」这个思路做成了审批权分配。上期教程里那把尺子现在更有用了:<strong>你要是打算开 Approvals,正好拿它量一次自动批准的网眼有多大。</strong></li><li><strong>OpenAI Performance Factory(1,700+ 次调查、约 15 个 PR 合入)</strong> — <strong>没下文</strong>,本周零提及。</li><li><strong>微软 agent-framework 被投毒(八家独立报告、<code>.pth</code> 启动钩子)</strong> — <strong>没下文</strong>,本周零提及,根因各家说法仍不一致。同类暴露面本周换了个地方出现:cnpmcore 的缺失认证 CVE(见「没收的」),一样是私有发布通道。</li><li><strong>Java4Shell(CVE-2026-114938)</strong> — <strong>有后续</strong>。11-25 OpenAI / Cisco 的 Shirudo 拿它当头号 demo:用 Codex 生成的 eBPF 屏障挡住打向运行中 Elasticsearch 的利用。<strong>注意这是 OpenAI 自己的受控测试,没有独立复现</strong>,不改变上期的处置建议——该升的升,升不了的加 <code>-XX:-UseBASE64Intrinsics</code>。</li><li><strong>(上期日历)OpenAI Agent Builder / Evals / <code>v1/prompts</code> 关停</strong> — <strong>今天就是 11-30,到期日</strong>。还没查的现在查:grep <code>pmpt_</code> 前缀、<code>/v1/evals</code> 和 <code>/v1/prompts</code> 调用。别误伤:Responses API 没被弃用,ChatKit 也还在。</li></ul>
+<h2 id="-本周没收的">本周没收的</h2>
+<ul class="list"><li><strong><a href="https://docs.bigmodel.cn/cn/guide/models/glm-5.4" target="_blank" rel="noopener noreferrer">智谱 GLM-5.4</a>(750B、首个 Loop Transformer 架构的 GLM、上下文 1M)</strong> — 本周最大的模型发布,不收,理由不是架构不有趣,是<strong>你动不了手</strong>:<strong>按量 API 没开</strong>(说要等安全评估)、<strong>权重没开源</strong>(只承诺「以负责任的方式」,无日期),目前只能走 GLM Coding Plan 订阅。更关键的是<strong>唯一公开的 benchmark 是一个 30B 的消融对照,不是 750B 本体</strong>(MMLU-Pro 71.14→74.47、GPQA-Diamond 47.62→56.31、AIME25 19.17→30.42),<strong>本体零 benchmark</strong>。里面唯一值得记的一条是副作用而不是分数:<strong>平均输出长度在 GPQA-Diamond 和 MMLU-Pro 上降了 10~14%</strong>,官方归因为推理搬进了循环的隐式深度——<strong>少吐 token 也是省钱</strong>,这个指标比跑分值得盯。<strong>等按量 API 开放或权重放出,任意一个发生我就收。</strong></li><li><strong><a href="https://openai.com/index/introducing-shirudo/" target="_blank" rel="noopener noreferrer">Shirudo</a>(OpenAI + Cisco 开源,让 agent 生成签名 eBPF 屏障热插进运行中的内核,BSD 2-Clause)</strong> — 这条我犹豫最久,想法是本周最漂亮的:<strong>agent 复现并验证 exploit → 生成 eBPF 屏障 → 人看过证据批准 → 不重启热加载</strong>,证据链是产出物的一部分,屏障带加密签名、配 TPM 留可验证记录,等于把「等补丁」那段窗口期变成了可以自己动手的事。不收是因为<strong>现阶段装不进任何一个发行版</strong>:仓库自述 <strong>pre-release</strong>,README 要求内核<strong>带 signed-loader ABI、打上 Shirudo 自己的内核补丁,外加 TPM 2.0</strong>。而且两个 demo <strong>全是 OpenAI 自己的受控测试,没有独立复现</strong>。底座是 Cisco 旗下 Isovalent 2022 年开源的 Tetragon,<strong>已经在用 Tetragon 的人可以现在就去读这层怎么加的</strong>。<strong>等它能装进一个主流发行版的主线内核,或者等第一篇独立复现。</strong> 技术 webinar 在 12-15。</li><li><strong><a href="https://www.sonarsource.com/resources/library/prompt-injection-coding-agents/" target="_blank" rel="noopener noreferrer">Sonar 的 coding agent 提示注入报告</a></strong> — <strong>它的几个数字我在上面第 1 条里引了,但它本身不够格单列。</strong> 数字确实好用:61% 的开发者同意「AI 产出的代码看起来对、其实不可靠」,<strong>只有 48% 每次提交前都检查 AI 写的代码</strong>,用 SonarQube 做验证的那批<strong>报告 AI 相关线上事故的概率低 44%</strong>;另有研究用 314 个 payload 打开启自动批准的 Cursor 和 GitHub Copilot,<strong>执行恶意命令成功率最高 84%</strong>。不收的原因有两条:<strong>调查数据来自 Sonar 自家的 State of Code 2026,而 Sonar 卖的就是这个问题的解决方案</strong>,那个「低 44%」是厂商用自家数据证明自家产品;84% 那个数来自另一项独立研究,不是 Sonar 实测,<strong>引用时要分清楚</strong>。机制部分没有新信息——「agent 分不清数据和指令」这件事说了一年了。</li><li><strong><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Claude Code 2.1.331</a>(Code Mode 进 Bedrock / GCP Agent Platform / Microsoft Foundry,135 项 CLI 变更)</strong> — 不收,对个人没有量级变化。对走企业云合同的团队倒是有一条实际意义:<strong>能在既有 AWS / GCP / Azure 合同里评估 Code Mode 了,不必单独走 Anthropic</strong>,这是采购路径变了不是技术变了。顺手修的坑值得知道但不值得分析(脚本输出截断时给完整文本路径、<code>--bare</code> 现在告诉 Claude 能调什么、<code>--resume</code> 跨权限模式不再丢 thinking 和 prompt cache、MCP 工具调用不再因对端回包格式不对而挂死 30 分钟)。<strong>那条「删了危险操作护栏」的传闻明确不收</strong>:只有第三方追踪器 marckrenn/claude-code-changelog 有,官方 changelog 无对应条目,<strong>而且这段在 2.1.324 / .326 / .329 / .330 之间反复增删,很可能是 diff 噪声</strong>——在自己机器上实测,别照着别人的结论改配置。</li><li><strong><a href="https://github.com/chizy7/tether" target="_blank" rel="noopener noreferrer">tether</a>(Rust 写的 model-agnostic MCP 原生 agent 运行时,沙箱 + 硬预算 + 可重放 trace)</strong> — 形态对上了一个真痛点,<strong><code>tether eval</code> 那个思路和上期教程是同一个母题</strong>:拿录下来的 trace 当回归测试集,对着 <code>eval.toml</code> 断言 <code>outcome</code>、<code>max_steps</code>、<code>max_usd</code>、<code>no_deny</code>、<code>tool_called</code> / <code>tool_not_called</code>、<code>file_contains</code>;<code>tether replay</code> 不联网不花钱重跑一条 trace,<code>tether diff</code> 指出两次跑哪里分叉。重放语义也写得诚实——<strong>它压根不跑 agent,只按顺序重发录下来的请求和工具调用,工具结果按「工具名 + 参数」匹配</strong>。不收是因为<strong>单源、零采用度数字、无任何第三方实测</strong>。等有人贴出「我拿 trace 当回归跑了一个月,拦住了 N 次」。</li><li><strong><a href="https://www.redpacketsecurity.com/cve-alert-cve-2026-136181-cnpm-cnpmcore/" target="_blank" rel="noopener noreferrer">cnpmcore 缺失认证漏洞 CVE-2026-136181</a></strong> — CWE-306,向量 <code>AV:N/AC:L/PR:N/UI:N</code>、机密性高影响,<strong>上游凭据暴露,可能被读私有包或直接发恶意包</strong>。不收不是因为不严重,是因为<strong>它是待办不是判断题,而且命中面窄</strong>:只影响自建或对外的 npm 兼容私服、尤其是配了上游 token 的那种。目前<strong>无 KEV / 无 EPSS / 无公开 PoC</strong>。<strong>国内团队用 cnpm 做私有 registry 的不少,今天去确认一下版本就行,不需要我分析。</strong></li><li><strong><a href="https://openai.com/index/inside-the-codex-sandbox/" target="_blank" rel="noopener noreferrer"><code>codex sandbox</code></a></strong> — 没进热点,但进了下面的教程,所以不在这里重复判断。单源(OpenAI 11-18 工程博客 + Simon Willison 撰文),无采用度数字——<strong>证据不够进热点,但它是本周唯一一个「五分钟能装上、立刻降低自动批准风险」的东西</strong>,所以我把它放到动手那一栏去。</li></ul>
+<h2 id="-动手教程把不可信的东西关进-os-级沙箱跑一条命令">动手教程:把不可信的东西关进 OS 级沙箱跑,一条命令</h2>
+<p><strong>本周第一组热点的风险对冲:<code>codex sandbox</code> 能脱离 agent 会话单独用,任何命令都能塞进去</strong></p>
+<blockquote class="why">你将做出:一个你以后装可疑依赖、跑陌生 postinstall 脚本、执行网上抄来的一次性脚本时的<strong>默认入口</strong>——进程只能写你指定的那个目录,出站流量默认全拦。做完你会知道你平时跑的那些命令里,<strong>哪些其实在偷偷读写沙箱外的东西</strong>。</blockquote>
+<p><strong>准备</strong>:</p>
+<ul class="list"><li><strong>Codex CLI</strong>(<code>brew install codex</code> 或 npm 装)。macOS 或 Linux 都行:<strong>macOS 用系统自带的 Seatbelt(<code>/usr/bin/sandbox-exec</code>),Linux 用一个叫 <code>codex-linux-sandbox</code> 的内部 helper</strong>——<strong>不走 VM 也不走容器</strong>,所以开销小到可以当日常命令用,但上限就是 OS 给的那点能力。</li><li>一个你<strong>真的不太信任</strong>的东西当靶子:一个没听说过的 npm / pip 包、一个从博客里抄来的 <code>install.sh</code>、或者本周那个 cnpmcore 私服上拉下来的某个内部包。</li><li>15 分钟。这不是一个下午的项目,是一个习惯的开关。</li></ul>
+<p><strong>跟着做</strong>:</p>
+<ol class="steps"><li><strong>先确认你这版有没有这个子命令。</strong> <code>codex sandbox --help</code>。它是 OpenAI 11-18 那篇工程博客里点出来的能力——<strong>沙箱脱离 agent 会话也能用</strong>,<code>codex sandbox</code> 后面跟任意命令,按指定的 permission profile 跑。没有这个子命令就先升级 Codex CLI;升完还是没有,说明你这条发行通道还没带上,<strong>先停在这里,别照着后面的步骤瞎试</strong>。</li><li><strong>拿一条你确定安全的命令摸清三档权限的边界。</strong> 三档写权限是 <code>read-only</code>、<code>workspace</code>(只准写当前仓库根目录)、<code>danger-full-access</code>。先在 <code>read-only</code> 下跑一条会写文件的命令(比如 <code>touch /tmp/x</code> 或 <code>npm ci</code>),<strong>看它怎么失败、报什么错</strong>。再换 <code>workspace</code> 跑同一条,看仓库内能写、仓库外还是不能。<strong>这一步的意义是让你认得出「被沙箱拦了」长什么样</strong>——以后真拦到的时候你不会误判成程序 bug。</li><li><strong>把靶子放进去跑,重点看它试图越界的地方。</strong> 在一个<strong>空目录</strong>里跑你那个可疑的安装:<code>cd /tmp/untrusted-$(date +%s) &amp;&amp; codex sandbox --&lt;workspace 档&gt; -- npm install &lt;那个包&gt;</code>。<strong>注意是空的新目录,不是你的项目目录</strong>——装下来的东西是不可信数据,别让它和你的代码待在一起,也别在它里面直接跑解释器或构建工具(<strong>解释器会从当前目录加载代码,一个被放进去的 <code>json.py</code> 能在 <code>import json</code> 时跑起来</strong>)。然后读报错:<strong>凡是它抱怨「写不了 xxx」「连不上 yyy」的地方,就是它在沙箱外想干的事</strong>。本周那个 GPGME 的教训在这里同样成立——你以为你在装一个包,实际上在执行一串你没读过的脚本。</li><li><strong>把网络这一半也打开看。</strong> Codex 的 agent 跑的命令出站流量全部过一个<strong>本地过滤代理,默认拦掉任意外连、只放行指定的开发者端点</strong>。对着你第 3 步那个靶子,确认它有没有往名单外的地址发东西。<strong>这正是对冲 Claude Ship 那条风险的最直接一招</strong>:自动批准的前提是「被改坏了也出不去」,而出站白名单是你今天就能加上的那道闸,不用等任何产品。</li><li><strong>把它变成默认入口,别靠自觉。</strong> 在 shell 里加一个 alias(比如 <code>sbx=&#x27;codex sandbox --&lt;你选的档&gt; --&#x27;</code>),以后所有「我不太确定这玩意儿干什么」的命令都从 <code>sbx</code> 走。配套记一条:<strong><code>danger-full-access</code> 这档存在的意义是让你知道自己正在放弃沙箱</strong>——如果你发现自己一周用了三次,那不是沙箱太严,是你该去查查那三个东西到底要写哪里。</li></ol>
+<blockquote class="quote">做完你会:多一个成本接近零的默认习惯,以及一个意外收获——<strong>第 3 步的报错列表,就是你日常工具链里「实际权限需求」的一份真实清单</strong>。下一步有两个方向:把 <code>sbx</code> 挂进你的 CI,让第三方 action 和 postinstall 脚本也走这一档;或者对照本周 Workspace 那条,想清楚你的 agent 到底需要哪些出站端点,把白名单写死。</blockquote>
+<ul class="list"><li>🔗 原理与三档权限的出处:<a href="https://openai.com/index/inside-the-codex-sandbox/" target="_blank" rel="noopener noreferrer">Inside the Codex sandbox(OpenAI 工程博客,Michael Bolin,11-18)</a></li><li>🔗 同一模式的另一种叫法:Simon Willison 11-17 前后撰文称之为 <strong>external sandbox pattern</strong>;同线还有 OpenAI 11-12 的《Securing persistent agents like OpenClaw at OpenAI》(日报记录,本期未能联网核实原文链接)</li><li>🏷️ 来源:OpenAI 官方工程博客 · 难度:入门</li></ul>
+<hr>
+<p><em>每周二更新 · 热点从本周日报筛出,证据见各条 · 链接指向原文</em></p><nav class="daynav"><a href="2026-11-24.html">← 上一期</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每周筛选 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
