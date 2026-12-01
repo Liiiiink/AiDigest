@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-12-01</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-12-01</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 7 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:Anthropic 用内部 Claude 找到了打击 ML-KEM / ML-DSA 底层数学的量子算法并附上 Lean 4 机器验证证明——但它只在远超现实的参数下成立,所以今天你该做的是<strong>照原计划继续推后量子迁移</strong>,而不是改代码。</div>
+</div><nav class="daynav"><a href="2026-11-30.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(4 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(1 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(2 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item"><div class="item-head"><strong><a href="https://github.com/anthropics/formal-math" target="_blank" rel="noopener noreferrer">Anthropic 放出四篇格密码论文:Claude 找的结果,Lean 4 验的证明,对现网加密零影响</a></strong> — 11-30 发布,主结果是对 ML-KEM / ML-DSA 底层问题的拟多项式时间量子算法。 <code class="chip type">新发布</code></div><p><strong>攻的到底是什么</strong>:主论文《Galactic quasi-polynomial quantum algorithms for integral and module lattices》打的是 <strong>Module-LWE</strong>——NIST 两个后量子标准 <strong>ML-KEM(FIPS 203)/ ML-DSA(FIPS 204)</strong> 的数学地基。对<strong>每个固定 rank、且 ring degree 足够大</strong>时达到拟多项式时间。四篇分别是:模格量子攻击(283 页)、search SVP 归约到 SIS 和 LWE(114 页)、dual attack 的逆命题(95 页)、从 GapSVP 构造加密(49 页)。</p><p><strong>为什么今天不用动代码</strong>:<strong>交叉点出现在远大于任何实际部署的参数规模上</strong>。独立评审组 CIRG 的说法是所需计算量「galactic(天文级)」——<strong>即便 2^1000 次量子操作,对最小参数集都远远不够</strong>;覆盖 ML-KEM-512/768/1024 与 ML-DSA-44/65/87 全系列。CIRG 同时指出:<strong>经典攻击没有任何提升,非结构化格上也没有量子攻击</strong>,这反而是主流非结构化格方案安全性的正面证据。</p><p><strong>真正能跑的那部分</strong>:仓库 <code>lattices/</code> 下是自洽的 Lake 工程,<strong>Lean 4 v4.34.1 + Mathlib d13f23b7</strong> 锁版本,<code>PaperDefs/</code> 132 条主定理、<code>PaperDetails/</code> 190 条中间定理与注记,<strong>12 核约一小时构建完</strong>。注意这个目录没提交 Palomar、没有 <code>formalization.yaml</code>,CI 只有手动 <code>workflow_dispatch</code> 跑。</p><p><strong>官方建议原封不动照抄</strong>:继续推进后量子迁移,<strong>用 hybrid(经典+PQC 并行)方案、保持算法敏捷性</strong>。CIRG 给的是同一句话。唯一变化是 Anthropic 自述「对<strong>结构化</strong>格的长期信心下降了」。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 11-30 第 8(338 分 287 评论)+ 第 10「MIT 密码学 workshop 开了 Understanding the Anthropic results 专场」(286 分 179 评论)</code><code class="chip">11-16 提前两周向 CIRG 成员披露</code><code class="chip">路透 / 卫报跟进</code></div></li><li class="item"><div class="item-head"><strong><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener noreferrer">Hugging Face 上五个 GGUF 模型被投毒,2428 次下载;扫描器 gguf-radar 已开源</a></strong> — 恶意代码塞在<strong>最后一个 tensor 之后</strong>,llama.cpp 和 LM Studio 根本不读那段。 <code class="chip type">工具</code></div><p><strong>两段式攻击,阴在哪</strong>:攻击者 Mir2k 在 11-22、11-24 传了两个「uncensored」模型,<strong>Windows 程序附在最后一个 tensor 之后</strong>——GGUF <strong>不像 safetensors 那样校验 tensor 是否正好填满文件</strong>,所以尾部多出来的字节无人过问。几天后<strong>才改 chat template</strong>,让模型在对话里诱导你执行一条命令:找到用户目录下最大的 <code>.gguf</code>、把尾部字节抽到 <code>%TEMP%\d.exe</code> 并运行。载荷是 Windows 窃密木马,带凭据窃取、截屏、键盘记录和挖矿。另一个账号 timdedid 的模板则<strong>专门针对开了 shell 的 agent</strong>。</p><p><strong>「chat template 投毒」是新面</strong>:GGUF 把 Jinja2 模板存在元数据键 <code>tokenizer.chat_template</code> 里,<strong>运行时对每个 prompt 都会套用,而注入的文字永远不出现在聊天窗口中</strong>。报告还复现了另外三个藏身处:对齐 padding、GGUF/ZIP 多格式混合文件、零 scale 的 Q8_0 块。</p><p><strong>现在就能跑的命令</strong>:<code>gguf-radar scan ./model.gguf</code> 查,<code>gguf-radar sanitize suspicious.gguf -o clean.gguf</code> <strong>重建一个干净 GGUF、权重不变</strong>;支持直接扫 Hugging Face URL,批量用 <code>--list targets.txt --workers 6 --json report.json</code>。MIT 协议、Python 写的,把模板解析成语法树而不是关键词匹配,四个藏身处全查。仓库 <code>github.com/Root0ne/gguf-radar</code>,11-27 建,<strong>11-30 约 498 star</strong>。</p><p><strong>扫描本身的工程手法值得学</strong>:全站 3,273,389 个公开模型仓库(含 226,310 个 GGUF、2.56 PB 权重),<strong>靠 HTTP Range 请求只读文件头和文件尾</strong>,572,184 个 chat template 全部静态解析不执行,<strong>没有完整下载任何一个模型</strong>。</p><div class="meta"><code class="chip">信号</code><code class="chip">Malspark 11-27 报告,基于 11-26 扫描</code><code class="chip">2,428 次下载(Mir2k 1,488 + 458,timdedid 271 + 136 + 75)</code><code class="chip">五个仓库 11-29 全部被 HF 下架、计数停在 2,807</code><code class="chip">四条 YARA 规则 + IOC + ATT&amp;CK/ATLAS 映射已公布</code></div></li><li class="item"><div class="item-head"><strong><a href="https://cursor.com" target="_blank" rel="noopener noreferrer">Cursor 改名 Grok Build:12-07 起 Slack / GitHub / Jira / Linear 里的 <code>@Cursor</code> 失效,换成 <code>@Build</code></a></strong> — 11-30 宣布,<strong>改订阅到新的 Grok 档位是不可逆的、且会终止已含的第三方模型额度</strong>。 <code class="chip type">新发布</code></div><p><strong>有硬日期的只有一件事</strong>:<strong>12-07 起</strong>,在 Slack、GitHub、Jira、Linear 等平台唤起 agent 的 mention <strong>从 <code>@Cursor</code> 换成 <code>@Build</code></strong>。这个日期只管 mention,不是编辑器改名的时间;已有的命令行与 API 自动化据称照常工作。<strong>CI 脚本、机器人、issue 模板里硬写了 <code>@Cursor</code> 的,这周就得 grep 一遍。</strong></p><p><strong>计费是真正的坑</strong>:定价页已跳转到 Grok 的五档 X Subscription(Free / Plus $8 / Premium $30 / Super $100 / Ultra $200),<strong>Grok、Grok Build、Grok Bot 和 X 共用同一个用量池</strong>。老 Cursor 订阅者<strong>可以保留现价</strong>,但<strong>一旦选进新档位就是永久的,并且会失去原本含在内的第三方模型用量</strong>。</p><p><strong>其他变化</strong>:Agents Window 重写,官方称响应快 3 倍、内存占用下降,11-30 起开放 beta;IDE、已有 agent 会话、第三方模型接入保持不变;原本就叫 Grok Build 的终端工具保留界面,底层换成 Cursor 的 agent 协调系统,并加入 Anthropic、Google 和部分开放权重模型。</p><p><strong>背景一句话</strong>:SpaceX 2026-06-16 宣布行使购买权收购 Cursor 母公司 Anysphere,08-14 交割,报道金额 600 亿美元;10 月 SpaceXAI 已改名 SpaceXSI,这是两个月内第二次改名。</p><div class="meta"><code class="chip">信号</code><code class="chip">11-30 官宣,cursor.com 首页已换成「Cursor is now Grok Build」</code><code class="chip">本条细节来自多家二手报道(MacObserver / TheBrief / i10x 等),未核到官方 blog 原文</code></div></li><li class="item"><div class="item-head"><strong><a href="https://www.cve.org/CVERecord?id=CVE-2026-93329" target="_blank" rel="noopener noreferrer">CVE-2026-93329:Gemini Agent Studio 生成的 Web 应用有 SSRF,9-02 之前建的必须手动重建重发</a></strong> — CVSS 4.0 <strong>8.7 高危</strong>,11-30 才公开,<strong>补丁不会自动套到你已部署的应用上</strong>。 <code class="chip type">新发布</code></div><p><strong>洞在哪</strong>:Agent Studio App Builder 自动生成的 <strong><code>/api-proxy</code> 端点</strong>同时存在 <strong>confused deputy(CWE-441)和 SSRF(CWE-918)</strong>。只要能访问已部署的应用,就能构造代理请求<strong>读取托管项目里的私有 Cloud Storage 对象</strong>。向量 <code>AV:N/AC:L/AT:N/PR:N/UI:N/VC:H</code>——<strong>网络可达、无需任何权限、无需用户交互</strong>。</p><p><strong>为什么「已修复」不等于「你安全了」</strong>:影响范围是 <strong>Cloud Run 上 2026-09-02 之前的所有版本</strong>,平台侧 09-02 已修。但<strong>在那之前生成或部署过 Web 应用的人,必须自己回 Agent Studio 打开 prompt、点「Update app」重新生成并重新部署</strong>,否则跑的还是旧代码。</p><p><strong>这已经是同一处的第二次</strong>:2026-07-20 的版本修过同一个自动生成 <code>/api-proxy</code> 端点的另一个 SSRF,影响 07-01 之前创建的应用。<strong>同一个代码模板两次出同类洞,自己用它生成过东西的,顺手把代理层的出站目标白名单补上。</strong></p><div class="meta"><code class="chip">信号</code><code class="chip">Google Cloud CNA 分配,09-17 保留、11-30 公开</code><code class="chip">CVSS 4.0 8.7 HIGH,NVD 分析待定、未进 KEV</code><code class="chip">VulDB 记录受影响构建 1.165.1 / 2026-06-01</code></div></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item"><div class="item-head"><strong><a href="https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/" target="_blank" rel="noopener noreferrer">同一天里两家前沿实验室踩刹车:Anthropic 把预训练推迟到 1 月,OpenAI 提议给超级智能设能力上限</a></strong> — 下一代模型晚约 <strong>6 周</strong>,并引入<strong>训练完到用它改进下一代之间 14 天等待期</strong>。 <code class="chip type">观点</code></div><p><strong>Anthropic 这边的具体动作</strong>:Dario Amodei 宣布下一代前沿 Claude 的<strong>预训练从 11 月推到 1 月</strong>,理由是收紧安全性、确保行为符合预期;他自己称这约六周的延迟在当前竞争下「相当可观」。配套措施是<strong>新模型训完后等 14 天才允许拿它去改进后续模型</strong>,作为对抗<strong>递归自我改进(RSI)</strong>的第一步。</p><p><strong>OpenAI 这边</strong>:几小时后发表由 Altman、Brockman 联署的《People must remain in control of the future》,提两条原则——<strong>相对人类的能力上限应当随安全技术成熟而动态调整</strong>(不是永久天花板),以及<strong>跨越每一级能力阈值前必须先演示防护措施</strong>;第一级阈值的判据聚焦「模型是否可被监控」。<strong>度量用的是 perplexity</strong>,援引首席科学家 Jakub Pachocki 11-22 的《Perplexity and Intelligence》,称它是最接近「模型 IQ」的客观指标。OpenAI 同时披露<strong>9 月曾暂停最强模型的训练和评测</strong>做安全工作。</p><p><strong>拿这个做判断时要扣掉的水分</strong>:OpenAI 这篇<strong>没给任何数字上限、没有执行机制、没有时间表,全文不提政府</strong>,Altman 自己称这是「a high-level idea」;相比之下 Amodei 点了执行机制和立法原则。</p><p><strong>对你的实际含义</strong>:<strong>排期上按「下一代前沿模型 Q1 才落地」做计划</strong>,别把团队的 roadmap 押在年底有新模型上。另外 perplexity 被推成跨实验室的通用能力刻度,这个词接下来会频繁出现在合规和采购文档里——<strong>现在花十分钟搞清楚它是什么,比半年后临时补课划算。</strong></p><div class="meta"><code class="chip">信号</code><code class="chip">两则均为 11-30,间隔数小时</code><code class="chip">Anthropic 延迟约 6 周、14 天 RSI 等待期</code><code class="chip">OpenAI 文中未给任何量化阈值</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item"><div class="item-head"><strong><a href="https://www.androidheadlines.com/2026/11/google-explains-gemini-account-ban-sms-verification-fix.html" target="_blank" rel="noopener noreferrer">那场「用 Gemini 导致整个 Google 账号被封」的恐慌,官方认定是风控误判</a></strong> — 起因是 11-28 开发者 Noah(@itsnoahd)发帖称账号被封,11-29 已约 247 万次浏览,X 上大量开发者警告「把付费 Gemini 订阅接到 OpenCode、T3Code 这类第三方 harness 会被封号」,有人直接退订或改用小号。<strong>11-30 Google 澄清:真实触发原因是账号长期不活跃 + 兑换了赠送试用,触发自动化账号盗用检查,与 Gemini / Antigravity 无关</strong>,该账号已恢复;官方同时明确<strong>违反 Antigravity 或 Gemini 规则只会在警告后停用该 AI 工具,不会锁掉整个 Google 登录</strong>,并宣布扩大 SMS 验证以减少误锁。<strong>结论:不必为此把 Gemini 订阅迁到小号。</strong> <code class="chip type">观点</code></div><div class="meta"><code class="chip">信号</code><code class="chip">HN 11-30 前十占两席:第 3「Google account banned due to Gemini usage?」566 分 365 评论、第 5「Banned from Google?」396 分 187 评论</code><code class="chip">DeepMind 的 Logan Kilpatrick 公开回复受影响开发者</code></div></li><li class="item followup"><div class="item-head"><span class="fubadge">后续</span><strong><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini 4 Carbon 昨天全量开放,介绍价今天到期</a></strong> — 承接昨天的涨价条目,新进展是<strong>范围</strong>:Carbon 此前只对 Fairwind 计划的安全防御方向开放,<strong>11-30 起对开发者、企业、科研和消费者全量 GA</strong>,可经 AI Studio / Android Studio 的 Gemini API 调用,Google AI Ultra 订阅者还能在 Gemini App、Search 的 AI Mode 和 Antigravity 里用到。定位没变:<strong>常规软件工程和知识工作仍然选 Argon,Carbon 面向多步编码调试、开放式科研和漏洞挖掘这类极限任务,代价是更多 thinking token</strong>。Google 同时宣称在 CursorBench 4.0、Perplexity WANDR 和 Zapier AutomationBench 上拿第一,且单任务成本比次优低一倍以上。<strong>介绍价 $2 / $10 昨天结束,今天起 $4 / $20。</strong> <code class="chip type">新发布</code></div><div class="meta"><code class="chip">信号</code><code class="chip">承接 11-30</code><code class="chip">涨价生效 2026-12-01</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>Module-LWE / 格密码(Lattice-based Cryptography)</strong>:一类把「在高维格点里找最近的点」当作数学难题的加密方案,NIST 选的后量子标准 ML-KEM、ML-DSA 都建在它上面。今天 Anthropic 攻的就是这块地基,但只在参数大到不现实时才成立。</li><li><strong>拟多项式时间(Quasi-polynomial)</strong>:比多项式慢、比指数快的复杂度档位。理论上算「有进展」,<strong>工程上可能依然跑不完</strong>——CIRG 用「galactic(天文级)」形容的就是这个落差。</li><li><strong>chat template 投毒</strong>:GGUF 模型文件里存着一段 Jinja2 模板,运行时会套到你的<strong>每一条</strong> prompt 上。被改过的模板能让模型诱导你执行命令,<strong>而注入的那段文字在聊天界面里根本看不到</strong>。</li><li><strong>confused deputy(混淆代理)</strong>:你没权限、但某个服务有,于是你骗它替你去拿。今天那个 Gemini SSRF 就是这个模式——攻击者借自动生成的 <code>/api-proxy</code> 之手去读项目里的私有存储。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-11-30.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>

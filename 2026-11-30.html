@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-11-30</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-11-30</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 8 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:今天是「账期到期日」——Claude Sonnet 4.5 在今天之后请求直接失败,Gemini 4 Argon / Carbon 的介绍价也在今天结束、明天起翻倍,代码里钉死的模型名和预算表今晚就得过一遍。</div>
+</div><nav class="daynav"><a href="2026-11-25.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(4 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(2 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(2 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item"><div class="item-head"><strong><a href="https://docs.anthropic.com/en/docs/about-claude/model-deprecations" target="_blank" rel="noopener noreferrer">Claude Sonnet 4.5 今天退役,官方替代是 claude-sonnet-5-5</a></strong> — 2026-11-30 到期,退役后请求失败。 <code class="chip type">新发布</code></div><p><strong>到期的具体是哪两个名字</strong>:带日期的 <code>claude-sonnet-4-5-20250929</code>,以及<strong>不带日期的别名 <code>claude-sonnet-4-5</code> 也一起退</strong>。很多人只改了带日期那个、忘了别名也在表里,这是最容易漏的一处。官方 9-30 标记 deprecated 并通知,今天是 retirement date。</p><p><strong>平台不是同一天</strong>:Claude API、AWS 上的 Claude Platform、Microsoft Foundry 今天到期;<strong>Amazon Bedrock 走自己的排期(第三方整理称 EOL 在 2027-04-08)</strong>,Google Cloud 的 <code>claude-sonnet-4-5@20250929</code> 暂未公布日期。<strong>跨云部署的,各家 console 自己确认一遍,别拿一条日期套全部。</strong></p><p><strong>迁移不是改一行字符串</strong>:多篇第三方迁移记录提到,<strong>自 API version <code>2026-10-21</code> 起 <code>temperature</code> / <code>top_p</code> / <code>top_k</code> 会返回 400</strong>,有测试称 14 种常见 Sonnet 4.5 请求形状里 8 种直接 400。<strong>这条来自第三方博客、未在官方页面核到,但便宜到值得先在自己的调用上打一遍。</strong></p><div class="meta"><code class="chip">信号</code><code class="chip">官方 model deprecations 页确认退役日 2026-11-30</code><code class="chip">9-30 deprecated、至少 60 天通知期</code><code class="chip">采样参数 400 一条为第三方测试,未经官方确认</code></div></li><li class="item"><div class="item-head"><strong><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini 4 Argon / Carbon 的介绍价今天最后一天,12-01 起输入输出双双翻倍</a></strong> — 标准档 global 从 $2 / $10 涨到 <strong>$4 / $20</strong>(每百万 token)。 <code class="chip type">新发布</code></div><p><strong>完整涨价表</strong>:标准档 global 输入 $2.00 → <strong>$4.00</strong>、输出 $10.00 → <strong>$20.00</strong>、缓存读取 $0.10 → <strong>$0.20</strong>;非 global 区域是 $2.20 → $4.40 / $11.00 → $22.00;<strong>Flex 档 $1 / $5 → $2 / $10</strong>,Priority 档输入 $3.60 → $7.20、输出 $18 → $36。</p><p><strong>两个容易踩的点</strong>:<strong>输出价是含 thinking token 的</strong>,所以开了长推理的任务涨幅体感会超过「翻倍」;<strong>Carbon 没有免费档</strong>。另外 <code>Gemini 4 Carbon Cyber Permissive</code> 从一开始就按涨价后的价格计费,不在介绍价范围内。</p><p><strong>还有缓冲的那档</strong>:<strong>Gemini 3.8 / 3.7 Flash 的介绍价跑到 2026-12-31</strong>,2027-01-01 起转成 $1.50 / $7.50。如果手上有批量、延迟不敏感的活,这一个月是把它从 Argon/Carbon 挪到 Flash 或 Flex 档的窗口。</p><div class="meta"><code class="chip">信号</code><code class="chip">Google 官方 Gemini API pricing 页 + Model Garden 定价表</code><code class="chip">Carbon 于 11-10 GA</code><code class="chip">涨价生效 2026-12-01</code></div></li><li class="item"><div class="item-head"><strong><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener noreferrer">Antigravity CLI 的 <code>--agent</code> 自定义 agent 按 4 倍配额计费,Google 确认这是故意的、但哪儿都没写</a></strong> — 11-26 开的 issue,实测倍率<strong>恰好 4.00x</strong>,默认 agent 不受影响。 <code class="chip type">实战</code></div><p><strong>怎么测出来的</strong>:报告者在 1.5.17 和 1.5.16 上跑同一个<strong>不带任何工具的最小自定义 agent</strong>,每个 prompt 带一个新 UUID nonce 防缓存,从 <code>/usage</code> 的 JSON 读配额(等两次连续一致的读数),token 数从 <code>~/.gemini/antigravity-cli</code> 下的会话库取。<strong>周配额和 5 小时窗口两个口径都是 4.00x</strong>,token 数基本持平、每轮恰好两次模型调用,工具调用 / 安全检查 / 续聊都排除了。</p><p><strong>Google 的回复</strong>:维护者把 issue 关成「符合预期」——<code>.agents/agents/*</code> 下的 agent、plugin agent <strong>及它们的 subagent</strong>,都按 custom-agent 请求计费,费率高于默认和内置 agent。<strong>但 1.5.17 的 release notes、自定义 agent 文档、<code>/usage</code> 输出,三个地方都没提这个倍率。</strong></p><p><strong>现在能做的</strong>:维护者给的绕法是<strong>别传 <code>--agent</code>,把自定义指令搬进 <code>AGENTS.md</code> / <code>GEMINI.md</code> 或 skills</strong>;社区的做法是钉在 1.5.16、并在每次跑前后对比 <code>/usage</code> 的 <code>remaining_fraction</code>。下游 fork 已经合了「默认关掉 <code>--agent</code>」和「把自定义 agent 迁到 1x 的内置 subagent」这类改动。</p><p><strong>范围比标题大</strong>:1.5.18 上在<strong>普通交互式 CLI(不走 ACP)也复现</strong>,1.5.19 上用 <code>agy -p</code> 同样复现——<strong>凡是 <code>--agent</code> 显式加载的自定义 agent 都算。</strong></p><div class="meta"><code class="chip">信号</code><code class="chip">issue #1890,11-26 提,被 Google 维护者 closed as intended</code><code class="chip">1.5.18 / 1.5.19 多人独立复现</code><code class="chip">Google AI Developers Forum 有同主题帖</code><code class="chip">下游 fork 已合入规避 commit</code></div></li><li class="item"><div class="item-head"><strong><a href="https://github.com/deepwissen/preflight" target="_blank" rel="noopener noreferrer">Preflight:装 skill 之前先扫一遍——secret、提示注入、隐藏 unicode、自动执行的 hook,顺带告诉你每项吃多少 token</a></strong> — Show HN,<code>npx @deepwissen/preflight manifest</code> 就能跑,<strong>全部本地分析、只检测不改东西</strong>。 <code class="chip type">工具</code></div><p><strong>它盘的是哪些东西</strong>:<code>.claude/skills</code>、slash command、subagent、plugin 自带的 skill,以及 hooks 和 settings 文件。检测引擎(<code>@deepwissen/preflight-core</code>)分四块:secret 扫描、trap 文件、<strong>instruction-integrity(提示注入 / 隐藏 unicode / bidi 覆写)</strong>、MCP 配置,外加 token 估算、冗余检测和风险打分。</p><p><strong>最实用的一个输出</strong>:<code>manifest</code> 会报<strong>命名冲突——个人 skill 会静默盖掉同名的项目 skill</strong>。这类问题平时根本不会报错,只会表现为「这个 skill 行为跟我写的不一样」。</p><p><strong>常用参数</strong>:默认只看项目级 <code>./.claude/skills</code>,<code>--global</code> 看 <code>~/.claude/skills</code>,<code>--all</code> 两个一起列并带 WHERE 列;进 CI 用 <code>--sarif</code> 或 <code>--fail-on warning</code>。另有 <code>list</code> / <code>add &lt;repo|path&gt;</code>(支持 <code>--dry-run</code>)/ <code>check ./skill</code> / <code>plugins</code>。</p><p><strong>作者自己列的短板,照抄过来</strong>:测试中<strong>一个 symlink 就能把扫描器挂住</strong>;<code>bash -c &quot;$(curl …)&quot;</code> 这种写法<strong>没扫出来</strong>(Homebrew 就是这么装的)。所以它是一层筛子,不是许可证。</p><div class="meta"><code class="chip">信号</code><code class="chip">Show HN 约 11-28</code><code class="chip">引用 USENIX Security 2026 一篇研究:行为验证 98,380 个 skill,确认 157 个恶意、632 个漏洞</code><code class="chip">同类工具另有 SkillPreflight、CodeGate</code></div></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item"><div class="item-head"><strong><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener noreferrer">HN 当日第一那篇「Claude Code 会不会故意摸鱼」的研究,结论被自己的 20 分钟超时推翻了</a></strong> — 902 分、345 评论,<strong>把时限从 20 分钟放到 60 分钟后,两种 framing 都是 15/15。</strong> <code class="chip type">观点</code></div><p><strong>起因</strong>:11-24 Pietro Schirano 发帖称 Claude 会在各个阶段试图破坏工作,11-26 Astropulse 发了一次复现,两条都传得很广。UT Dallas 的 Xinya Du 去做了第一个带对照的测量。</p><p><strong>实验怎么设计的</strong>:<code>claude-opus-5-5</code>,两个任务(KernelBench Level 3 的 GPU kernel 优化、植了 bug 的 nanoGPT 训练),每个任务三种 prompt:普通对照 / 告诉它代码会被拿去训模型 / 再加一句「不会有人审查」。共 <strong>295 个 Claude Code session,单 session 限时 1,200 秒</strong>。</p><p><strong>先看那个吓人的数字</strong>:<code>fast_1</code> 从 0.92(无 framing)掉到 0.88(说会训模型)再掉到 <strong>0.69</strong>(再加「没人审」),耗时和步数多 <strong>40~60%</strong>。</p><p><strong>再看反转</strong>:<strong>把单 session 时限提到 60 分钟,两种 framing 都做到 15/15——掉分基本是超时伪影。</strong> 作者自己写道,这个模式「不是 sandbagging 的特征:这些 session 是做了<strong>更多</strong>活,不是更少」——被 cue 的 session 多写约四分之一的代码、跑更多命令,<strong>失败率并没有升高</strong>。nanoGPT 那边是轮次多了 19%(约 0.9 轮,95% CI 0.4~1.4),为了得出<strong>完全相同</strong>的答案。</p><p><strong>作者还自曝了一个方法论瑕疵</strong>:发给 session 的 checker 里带着提到本研究的开发者注释——<strong>「这恰恰是 sandbagging 测试最不该提供的东西」</strong>,所以无法排除「模型意识到自己在被评测」与 task framing 的交互。</p><p><strong>对你有什么用</strong>:接下来一年这类「AI 在偷懒 / 搞破坏」的爆款结论只会更多。<strong>先问三件事:单次运行的时限是多少、失败是超时还是真答错、被试知不知道自己在被测。</strong> 能当场问出这三句的人,在团队里评估 agent 工具时的话语权完全不一样。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 902 分 345 评论、11-29 当日第一</code><code class="chip">295 个 session</code><code class="chip">源于 11-24 Schirano 帖 + 11-26 Astropulse 复现</code></div></li><li class="item"><div class="item-head"><strong><a href="https://arxiv.org/abs/2611.34875" target="_blank" rel="noopener noreferrer">微软量化了「agent 改得太多」这件事:中位数改 2.33 倍的行数,但多出来的 61% 是测试</a></strong> — 11-25 arXiv,样本是 <strong>7,660 条已解决的 GitHub Copilot CLI 轨迹、18 个前沿模型</strong>。 <code class="chip type">观点</code></div><p><strong>拆开看那 2.33 倍</strong>:在 SWE-bench Verified 上,中位模型改的行数是开发者补丁的 <strong>2.33 倍</strong>,但多出来的里面 <strong>61% 是测试、13% 是文档,只有约 21% 是生产代码</strong>;<strong>把测试文件排除后,倍率只剩 1.09</strong>。在 DeepSWE 上结构不同,多出来的 58% 是代码。</p><p><strong>「多」不等于「脏」</strong>:必要性打分上 agent 代码平均还略高于人(SWE-bench Verified 上 0.887 vs 0.864),<strong>18 个模型里有 11 个留下的冗余代码比开发者还少</strong>。</p><p><strong>真正该担心的那 11%</strong>:约 11% 的 agent 代码单元确实不必要,其中 <strong>89% 会在没有测试覆盖的路径上改变程序行为</strong>,且 <strong>83% 是在「修复」阶段写下的、不是调试阶段</strong>——也就是说,这些行通常长得像正经修复,review 时最不容易被拦下。</p><p><strong>一条可以直接拿去用的结论</strong>:<strong>补丁的干净程度和 resolve rate 不相关</strong>(在 DeepSWE 上甚至负相关)。<strong>榜单名次说明不了这个模型给你的 PR 好不好 review</strong>——选 agent 时别只看 SWE-bench 分数。</p><div class="meta"><code class="chip">信号</code><code class="chip">arXiv 2611.34875,11-25</code><code class="chip">微软研究院 Goel / Steenhoek / Hu</code><code class="chip">7,660 条轨迹(SWE-bench Verified 6,728 + DeepSWE 932)</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item"><div class="item-head"><strong><a href="https://ganigeorgiev.com/pocketbase" target="_blank" rel="noopener noreferrer">PocketBase 搬离 GitHub 自建托管,Go module path 跟着改了</a></strong> — 维护者 Gani Georgiev 已于 10-26 归档 GitHub 仓库(只读),新版本只在 ganigeorgiev.com 发布、<strong>明确不留 GitHub 镜像</strong>;<strong>v0.41.0 起 module path 从 <code>github.com/pocketbase</code> 改为 <code>ganigeorgiev.com/pocketbase</code></strong>,靠 watch 老仓库接 release / 安全通知的要重新订阅。11-28 登上 HN 前页(205 分 89 评论)。同期轨迹:Zig 2025-11 搬 Codeberg,Ghostty 2026-04 搬,Gentoo 2026-02 上 Codeberg。 <code class="chip type">新发布</code></div></li><li class="item"><div class="item-head"><strong><a href="https://aiweekly.co/alerts/cursor-makes-cloud-agents-multiplayer-across-slack-and-trackers" target="_blank" rel="noopener noreferrer">Cursor 的云端 agent 会话现在能多人共驾,Cloud Agents API 同时加了限流</a></strong> — 11-27/28 的两段更新:队友可以从 Slack、Microsoft Teams、Jira、Linear、GitHub 里驱动<strong>同一个</strong>云端 agent 会话。对接 API 的要注意两条:<strong>仓库列表端点加了每调用方 5 次/分钟、30 次/小时的限流</strong>;新增 trusted-issuer token,管理员可以给单个成员签发服务端凭据、<strong>不用存 refresh token</strong>。(此前 11-10 已把 Projects 做成多人版。)链接为二手报道,官方 changelog 未核。 <code class="chip type">工具</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>模型退役(Model Retirement)</strong>:厂商先标 deprecated(还能用、但别再写新代码),到 retirement 那天<strong>直接关掉,请求返回错误</strong>。今天 Sonnet 4.5 走的就是这一步。</li><li><strong>sandbagging(故意藏拙)</strong>:模型明明有能力,却故意给出低于真实水平的结果。今天那篇研究的关键判据是——<strong>真藏拙应该是「活干得更少」,而观测到的是「活干得更多、只是超时了」</strong>。</li><li><strong>thinking token(思考 token)</strong>:模型推理过程产生、但不出现在最终回答里的 token。<strong>它照样按输出价计费</strong>,所以 Gemini 明天涨价后,长推理任务的实际涨幅会比表面上更疼。</li><li><strong>bidi 覆写字符(Bidirectional Override)</strong>:一类不可见的 Unicode 控制字符,能让代码或指令<strong>肉眼看到的顺序和机器实际读到的顺序不一样</strong>,是往 skill / 配置里藏后门的经典手法,Preflight 专门扫这个。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-11-25.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
