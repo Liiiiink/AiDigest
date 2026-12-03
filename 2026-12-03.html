@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-12-03</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-12-03</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 7 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:NSA 昨天发了《立即行动推进后量子》公告——这是前天 Anthropic 那四篇格密码论文的第一个实质后果,也第一次给出了硬期限:<strong>2027-01-01 起新采购必须 CNSA 2.0 合规</strong>。</div>
+</div><nav class="daynav"><a href="2026-12-02.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(3 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(2 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(2 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item"><div class="item-head"><strong><a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener noreferrer">Astral 的 ty 1.0 发布:Rust 写的 Python 类型检查器,OpenAI 内部已全面换上,中位数提速 24 倍</a></strong> — 12-01 发布,官方称可用于生产;HN 当日 662 分。 <code class="chip type">新发布</code></div><p><strong>最硬的那个数据点不是 benchmark,是采用方</strong>:OpenAI 已把 ty 设为<strong>内部默认、部署最广的类型检查器</strong>,覆盖数百万行关键 Python 代码,迁移后<strong>中位数提速 24 倍、峰值内存降 73%</strong>。FastAPI 和 tox 也已采用。</p><p><strong>速度</strong>:README 的 home-assistant 冷跑对比 <strong>ty 1.62s / Pyrefly 1.72s / Zuban 7.40s / mypy 50.10s / Pyright 123.72s</strong>。第三方在 FastAPI(54 文件、23,803 行)上测得 <strong>ty 0.57s vs mypy 7.75s vs pyright 10.68s</strong>,峰值内存 124MB vs 327MB vs 570MB。</p><p><strong>正确性这次才是真进步</strong>:Python typing conformance 套件上,ty 现在是 <strong>14 个误报 / 13 个漏报</strong>(beta 时是 224 / 405),通过 <strong>95% 的测试文件</strong>(beta 时 29%);Astral 给的 mypy 数字是 190 / 109。1.0 新增<strong>泛型求解器、双向推断</strong>,以及 <strong>Pydantic / Django / pytest / attrs 的内置支持</strong>。未标注函数的返回类型推断是 opt-in。</p><p><strong>今天怎么试 + 什么时候别换</strong>:<code>uv tool install ty@latest</code> 或 <code>uvx ty check</code>,也有 VS Code 扩展,Python 3.10+,MIT。<strong>依赖 ty 还没对齐的 mypy 插件、或合规要求认证版本的,先别动</strong>;Astral 自己说 ty 有些地方更严、有些地方更松,结果会和现有检查器不一致。速度对比是厂商自测口径,Pyrefly 1.5 在 PyTorch 和 sympy 上有异议。</p><div class="meta"><code class="chip">信号</code><code class="chip">12-01 发布</code><code class="chip">HN 662 分</code><code class="chip">11 月对 PyPI 下载量前 25,000 的包做审计,用类型检查器的仓库里 ty 占 11.6%,近一年新建仓库里占 22.6%(Pyright 26.0%、mypy 62.9%)</code></div></li><li class="item"><div class="item-head"><strong><a href="https://allenai.org/blog/molmoweb2" target="_blank" rel="noopener noreferrer">Ai2 开源 MolmoWeb 2:三个尺寸的视觉网页 agent,27B 在 Online-Mind2Web 上 75.3% 压过 Claude Opus 4.6</a></strong> — 12-02 发布,<strong>Apache 2.0,权重 / 训练数据 / 训练代码 / 数据生成管线 / 评测 harness 全给</strong>。 <code class="chip type">新发布</code></div><p><strong>它干的活很具体</strong>:看当前页面截图,输出下一个浏览器动作(点击 / 输入 / 滚动),输入是「任务 + 截图 + 最近 30 个动作」。<strong>4B / 9B / 27B 三个尺寸,基座是 Qwen3.5</strong>,先在蒸馏出的浏览样本上做两段监督,再在真实网站上做 RL。</p><p><strong>数字</strong>:27B 在 <strong>WebVoyager 94.2</strong>、<strong>Online-Mind2Web 75.3</strong>(用 GPT-6 Luna 当裁判),对比 GLM 5.3 Flash 的 70.7 和 Claude Opus 4.6 的 65.8——而 GLM 5.3 Flash 大约是它的 12 倍。长链路的 Odysseys 上 <strong>46.0% 完全完成</strong> vs Opus 4.6 的 44.5%。<strong>4B 也有 60.3%</strong>。有害请求拒答率 95.5%。</p><p><strong>训练工程里值得抄的一条</strong>:RL 阶段用<strong>异步</strong>设计——从已完成的尝试里学习,同时其他浏览器会话继续跑,Ai2 说这让<strong>每步训练快了约 3 倍</strong>;裁判是一次调用给整段尝试打分,不做逐步奖励。</p><p><strong>注意</strong>:以上全是 Ai2 自报口径。但和闭源网页 agent 不同,<strong>这次连训练数据集 MolmoWebMix 2 和评测 harness 都放出来了,你可以自己复现</strong>。</p><div class="meta"><code class="chip">信号</code><code class="chip">12-02 发布</code><code class="chip">Apache 2.0,权重 + 数据 + 代码 + 评测 harness 齐全</code><code class="chip">承接 MolmoWeb 一代(只学演示),这次加了自我经验的 RL 配方</code></div></li><li class="item"><div class="item-head"><strong><a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noopener noreferrer">12-11 OpenAI API 下线 6 个模型族:gpt-5 / gpt-5-mini / gpt-5-nano / gpt-5-pro / o3 / o3-pro,没有自动回退</a></strong> — 还有 8 天,<strong>基于这些快照微调出来的模型同日一起失效</strong>。 <code class="chip type">资源</code></div><p><strong>替换表</strong>:<code>gpt-5</code> → <code>gpt-6.2-sol</code>;<code>gpt-5-mini</code> → <code>gpt-6.1-terra</code>;<code>gpt-5-nano</code> → <code>gpt-6-luna</code>;<code>gpt-5-pro</code> → <code>gpt-6.2-sol</code> 并在 Responses API 里加 <code>reasoning.mode: pro</code>;<code>o3</code> 和 <code>o3-pro</code> → 同上。</p><p><strong>最容易踩的坑</strong>:<strong>微调模型</strong>。形如 <code>ft:gpt-5-mini-2025-08-07:...</code> 的 model id 在 12-11 同样停,不是只停基座。今天就该 grep 一遍代码库和配置里的 model id。</p><p><strong>没有自动回退</strong>——到点直接请求失败,不会悄悄降级到别的模型。这是<strong>仅 API 侧</strong>的下线,不影响 ChatGPT 产品内的模型可用性。</p><p><strong>后面还有两批</strong>:<code>tts-1</code> / <code>tts-1-hd</code> / <code>gpt-4o-mini-tts</code> 在 <strong>2027-01-06</strong>,GPT-4o 和 GPT-4.1 的快照在 <strong>2027-01-14</strong>。</p><div class="meta"><code class="chip">信号</code><code class="chip">弃用通知发于 2026-06-11,执行日 12-11</code><code class="chip">二手源里有把替换型号写成 GPT-5.6 系列的,以 OpenAI 官方 deprecations 页为准</code></div></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item followup"><div class="item-head"><span class="fubadge">后续</span><strong><a href="https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/" target="_blank" rel="noopener noreferrer">NSA 发布《Immediate Actions to Push Toward Post-Quantum》,给出 6 步动作和 2027-01-01 硬期限</a></strong> — 12-02 发布,编号 <strong>PP-26-4956</strong>,七页;<strong>格密码标准没有被撤下</strong>。 <code class="chip type">观点</code></div><p><strong>新进展是什么</strong>:前天报的是 Anthropic 说未发布的 Claude 找到了针对 ML-KEM / ML-DSA 的理论攻击。今天的新东西是<strong>监管动作落地了</strong>——NSA 联合 CISA 和白宫 ONCD 发联合声明,并单独出了一份操作性公告,措辞是「<strong>立即加速</strong>」。</p><p><strong>六步动作(按优先级)</strong>:① 盘点密码用在哪儿;② TLS 服务迁到 TLS 1.3 + 批准的 profile;③ 建后量子 CA 和信任根;④ 换证书、给代码和固件重新签名;⑤ 升级软件固件以启用 PQC;⑥ 升不了的先隔离加监控。<strong>固件校验和软件签名信任根被排在最前</strong>,理由是已出货硬件里最难换。</p><p><strong>期限</strong>:新 NSS 采购 <strong>2027-01-01 起</strong>必须 CNSA 2.0 合规;不支持 CNSA 2.0 的设备 <strong>2030-12-31</strong> 前淘汰;全面要求 <strong>2031-12-31</strong>。指定算法仍是 <strong>ML-KEM-1024、ML-DSA-87、LMS/XMSS</strong>——<strong>也就是说被研究攻击的那两个,NSA 并没有换掉</strong>。</p><p><strong>怎么读这个信号</strong>:密码学专家组(CIRG)评估是「远不足以攻破现行 NIST 标准」,英国 NCSC 说建议不变,Coinbase 说对 BTC/ETH 无即时影响(比特币用的是 secp256k1 椭圆曲线,不是被攻击的结构化格)。<strong>所以这不是「加密完了」,而是「迁移时间表被 AI 辅助密码分析压缩了」</strong>。对你的实际影响:<strong>密码学资产盘点(cryptographic inventory)和证书 / 签名链的可替换性</strong>,正在从安全团队的内部话题变成带合同期限的工程任务——做基础设施、嵌入式、固件签名的,这是未来一年会实际落到工单上的活。</p><div class="meta"><code class="chip">信号</code><code class="chip">承接 12-01</code><code class="chip">本周第 2 次</code><code class="chip">12-02 NSA / CISA / ONCD 联合发布,公告编号 PP-26-4956</code><code class="chip">HN 上 &quot;NSA advises immediate transition to post-quantum cryptography&quot; 962 分 607 评论,整条线(含 CIRG 评估 806 分 439 评论)合计 1,300+ 评论</code></div></li><li class="item"><div class="item-head"><strong><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/" target="_blank" rel="noopener noreferrer">「The Bitter Lesson Ate Your AI Factory」:你精心搭的 agent 工作流,正在被下一个模型版本一个个吃掉</a></strong> — 12-02 上 HN 最高到第 2,<strong>284 分 235 评论</strong>。 <code class="chip type">观点</code></div><p><strong>论点</strong>:作者 Stanislav Zmiev 列了一份「死亡名单」——AI 代码补全、提示词工程、harness 工程、spec-driven development、loop engineering、software factory、dark factory——认为无论你往模型上叠多少领域知识和流程约束,<strong>更大更聪明的模型都会把它盖过去</strong>,并给了一张「每个工作流被哪个模型版本杀死」的对照表(o1 终结 few-shot / CoT 提示工程、Sonnet 3.7 让精雕细琢的 prompt 失去意义)。</p><p><strong>值得注意的是它引的实证,不是它的观点</strong>:Dan Luu 测了 26 条测试指令和流行的 testing skill 让 agent 实现 Zstd,「<strong>不加任何额外指令</strong>」反而高于平均;Kun Chen 发现<strong>强制 TDD 让 agent 变差</strong>;DeepSWE 上一个近乎裸奔的 mini-swe-agent 打平甚至超过 Claude Code 和 Codex CLI。</p><p><strong>别过度推论</strong>:作者自己留了口子——很多 skill 和护栏仍然有用,结论只对用前沿模型的人成立,本地小模型另算。<strong>对你的技能判断</strong>:值钱的是<strong>评估能力、问题分解和领域判断</strong>(换模型不贬值),贬值最快的是<strong>绑死某个模型当下弱点的脚手架</strong>——「工作流引入到被淘汰的间隔正在缩短」。写 harness 之前先量一下:不加这层,模型到底差多少。</p><div class="meta"><code class="chip">信号</code><code class="chip">12-02 HN 最高第 2,284 分 235 评论</code><code class="chip">作者给出可复查的三处第三方实验引用(Dan Luu / Kun Chen / mini-swe-agent on DeepSWE)</code><code class="chip">部分聚合站把它误读成讲数据中心成本,其实讲的是 agent 脚手架</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item"><div class="item-head"><strong><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener noreferrer">Claude-BugHunter 冲上 GitHub Trending 日榜第一:85 个 skill、16 个斜杠命令的安全测试技能包</a></strong> — MIT 许可,作者 Sachin Sharma,今日 <strong>+1,593 star</strong>。内容是 <strong>681 条从已披露漏洞报告里提炼的模式</strong>,覆盖 24 类核心漏洞,外加企业身份和基础设施攻击矩阵;其中 <strong>433 条标了可追溯引用</strong>。装法两种:插件路线 <code>/plugin marketplace add elementalsouls/Claude-BugHunter</code> 再 <code>/plugin install claude-bughunter@elementalsouls</code>(全部命名空间化在 <code>claude-bughunter:</code> 下,不往 <code>~/.claude/</code> 里拷文件);或者克隆后跑 <code>scripts/install.sh</code>。另有独立 CLI,<code>pipx install claude-bughunter</code> 装 <code>cbh</code>,支持 curl-only / Burp 代理(<code>cbh --burp</code>)/ Burp MCP 对话三种模式。<strong>技能是标准 SKILL.md 格式,Claude Code、OpenCode、Codex CLI 都能用</strong>。两点提醒:<strong>star 数在不同来源之间从 21.7k 到 33k 不等,增长曲线值得你自己看一眼再判断成色</strong>;以及这类包按定义是攻击性工具,只在你有授权的目标上用。 <code class="chip type">工具</code></div></li><li class="item"><div class="item-head"><strong><a href="https://x.com/simonw/status/2126735062469370191" target="_blank" rel="noopener noreferrer">Simon Willison:让模型写 SVG / Canvas / Blender 脚本画图,比用图像模型更好使</a></strong> — 原文 <strong>11-28</strong> 发表,12-02 在 HN 翻起来,<strong>439 分 195 评论</strong>。核心理由只有一个词:<strong>可编辑</strong>——产出是 SVG 就能直接改文字、能丢进 Inkscape / Illustrator / Boxy SVG,而位图模型出的图放大会糊、文字不可控。他的做法是在 AI Studio 里让 Gemini 4 Neon 出 SVG 海报再多轮迭代;因为 AI Studio 不能渲染 SVG,<strong>他是靠反复截图喂回去让模型自己改</strong>。适用边界说得很清楚:<strong>照片级写实还得用图像模型,但图表、海报、UI、数据可视化和游戏素材,写代码更划算</strong>。他顺带提了一句行业观察:他本以为 Anthropic 缺一个对标 Nano Banana 的产品,结果 Anthropic 的纯文本模型靠「用代码做设计」把这个洞补上了。 <code class="chip type">实战</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>结构化格密码 / ML-KEM、ML-DSA(Structured lattices)</strong>:NIST 选定的后量子加密和签名标准,安全性建立在「高维格点里找最短向量很难」这个数学难题上。<strong>被研究攻击的是它们的「结构化」版本</strong>——为了性能加了代数结构,而结构有时候就是突破口。</li><li><strong>CNSA 2.0</strong>:美国国家安全系统的强制算法套件,现在点名要求 ML-KEM-1024、ML-DSA-87 和 LMS/XMSS。<strong>它是采购门槛</strong>——所以这次的期限不是建议,是合同条款。</li><li><strong>类型检查器 / 渐进类型(Type checker / Gradual typing)</strong>:Python 的类型标注运行时基本不生效,要靠 mypy、Pyright、ty 这类外部工具在 CI 或编辑器里静态查。<strong>所以「换检查器」是真能换的</strong>,代价是不同工具的推断严格程度不一样,换完会多出或少掉一批报错。</li><li><strong>harness(智能体外壳)</strong>:模型之外的那一层——工具调用、循环控制、上下文管理、权限。今天的「Bitter Lesson」一文说的就是<strong>这层正在被模型能力反复吞掉</strong>:你为了绕开模型某个弱点写的脚手架,下一版模型补上那个弱点后就成了负担。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-12-02.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
