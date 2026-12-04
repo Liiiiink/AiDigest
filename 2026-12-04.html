@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-12-04</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-12-04</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 8 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:开放权重今天被量化了——Raschka 算出开放权重落后闭源前沿只有 <strong>2~6 个月</strong>,而且这个数字在 HN 上吵了 431 条评论,它直接决定你该不该自托管。</div>
+</div><nav class="daynav"><a href="2026-12-03.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(4 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(1 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(3 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item"><div class="item-head"><strong><a href="https://github.com/datadog-labs/ephyra" target="_blank" rel="noopener noreferrer">Datadog 开源 Ephyra:让 coding agent 自己写属性测试生成器,在 26 个开源项目里挖出 535 个 bug</a></strong> — 其中 <strong>373 个已被维护者确认、313 个已修复</strong>。 <code class="chip type">工具</code></div><p>战绩很硬:SQLite 三条 <code>DELETE</code> 能搞坏数据库(潜伏近 13 年)、PostgreSQL 一条 670 字节的查询要吃掉近 100 GB 内存来解析(至少 21 年)、OCaml 非穷尽 <code>match</code> 在安全代码里直接崩而不是抛 <code>Match_failure</code>(24 年)、DuckDB 带 <code>LIMIT 1</code> 的查询返回 3 行。</p><p>玩法和传统 fuzz 不一样:<strong>你只负责定义「属性」(程序永远该满足的规则),生成器交给 agent 写并根据跑测反馈持续改</strong>,失败时自动把输入 shrink 成最小复现例;agent 还能顺手做去重和定位。</p><p>Rust 写的,但<strong>能测别的语言的软件,已验证 C++ 和 Python</strong>。仓库里带 CLI、案例集和 Datadog 集成;上手就是让你的 coding agent 读 <code>README</code> + <code>STARTUP.md</code>,仓库里直接给了起手 prompt。<strong>注意是 Datadog Labs 的研究项目,不是受支持的商业产品。</strong></p><div class="meta"><code class="chip">信号</code><code class="chip">原文 11-24 发布</code><code class="chip">12-03 在 Lobsters 翻起</code></div></li><li class="item"><div class="item-head"><strong><a href="https://huggingface.co/openeurollm/prelude-base" target="_blank" rel="noopener noreferrer">OpenEuroLLM 放出 Prelude 9B:权重 / 数据 / 代码 / 训练日志全按 Apache 2.0 开,10T token、35 种语言</a></strong> — 12-03 上 HN <strong>812 分 202 评论</strong>,当日榜首。 <code class="chip type">新发布</code></div><p>规格:9B dense decoder-only、36 层、Qwen 3 风格架构,自训的 256k SentencePiece BPE 分词器(另有 128k 版),<strong>4K 预训练后扩到 256k 上下文</strong>。在 CINECA 的 Leonardo 超算上用 1,024 张 GPU 训出来。数据来自 DCLM / Nemotron-CC / FinePDFs / HPLT 3.0 / Starcoder,<strong>80% 是英语+数学+代码,剩下 20% 覆盖其他语言</strong>。</p><p>真正的价值在「全开」两个字:<strong>不只是权重,连训练数据、代码、W&amp;B 日志和 pre-anneal / post-anneal 两个 checkpoint 分支都给了</strong>——想复现或接着训的人今天就能动手。transformers / vLLM / SGLang 开箱即用。</p><p><strong>两个硬限制别踩</strong>:这是 <strong>base 模型,instruct 版还在做</strong>;而且<strong>没做安全过滤和对齐</strong>,不微调就别当 chatbot 部署。知识截止 2025 年底,无工具调用。多语言基准(Belebele、Global MMLU、INCLUDE、MultiBLiMP、xHellaSwag)在开放模型里表现强,德语 / 挪威语 / 芬兰语给了详细评测。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 812 分 202 评论</code></div></li><li class="item"><div class="item-head"><strong><a href="https://github.com/theblixguy/warm-worktrees" target="_blank" rel="noopener noreferrer">warm-worktrees:给 git worktree 之间共享构建缓存,构建时间砍 64~78%、磁盘省一半</a></strong> — Show HN,MIT 许可,<strong>专治 coding agent 开一堆 worktree 各自全量重编译</strong>。 <code class="chip type">工具</code></div><p>用法就一层包装:<code>warm run -- cargo test</code>。<strong>Cargo、SwiftPM、Xcode scheme 构建零配置可用</strong>,单个增量 TypeScript 项目走 <code>tsc</code> 也支持,自定义构建可以配置保留哪些路径。</p><p>官方 worktree 切换基准:Firefox for iOS、SwiftSyntax、ripgrep、VS Code 四个项目上<strong>构建耗时降低 63.8%~77.9%,磁盘占用降低 45.4%~50.5%</strong>。</p><p><strong>前提条件要看清</strong>:靠文件系统的 block cloning(reflink)实现——<strong>macOS 默认 APFS 直接能用;Linux 还是实验性的,需要 Btrfs 或开了 reflink 的 XFS</strong>,且 worktree 和 Warm 的构建 checkout 必须在同一个卷上。作者自己提醒:<strong>如果你平时只在一个 worktree 里重复构建,直接构建更划算。</strong> 装法 <code>brew install theblixguy/tap/warm</code> 或 <code>cargo binstall warm-worktrees</code>。</p></li><li class="item"><div class="item-head"><strong><a href="https://www.superlogical.com/updates/rex-available-to-everyone" target="_blank" rel="noopener noreferrer">Rex 终端取消等待名单,全员可用:为 agent 设计的终端 + 多路复用器,永久免费、可自托管、零遥测</a></strong> — 12-03 开放,公测期已发出近 <strong>14 万份邀请</strong>。 <code class="chip type">工具</code></div><p>对 agent 工作流有用的点在这两个:<strong>Activity Mode 把进程按「正在干活 / 等你拍板 / 已完成」分组并推通知</strong>——同时跑五个 agent 时不用来回切 pane 找谁在等确认;以及 <strong>Rex CLI 能在 pane 里起命令、等它结束、读输出、送输入、流式拿事件</strong>,配合 <code>rex do</code> 的 Lua 脚本可以把 agent 编排写成脚本,程序也能通过开放协议上报自己的状态。</p><p>会话持久化:断开后继续跑,重启或崩溃后任意设备能接回;支持走 SSH、Unix socket 或 Tailscale,跨机器复制粘贴。</p><p>平台现状要注意:<strong>macOS 原生客户端是主力(需 macOS 15+)</strong>,Rex Server 支持 Linux / Windows / FreeBSD,iPhone / iPad 版用来查作业和回应等待中的 agent(需 iOS 18+);<strong>Windows 原生客户端还在 alpha,预计 2027 年初;Linux 原生客户端明年才有</strong>。无遥测无分析,官方称看不到你的会话、命令和输出。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 640 分 235 评论</code><code class="chip">同时上 Lobsters 首页</code></div></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item"><div class="item-head"><strong><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" target="_blank" rel="noopener noreferrer">Sebastian Raschka 量化开放权重的滞后:距闭源前沿只差 2~6 个月,中国开放模型比美国的领先约 3 个月</a></strong> — 12-03 发表,<strong>HN 511 分 431 评论</strong>。 <code class="chip type">观点</code></div><p>方法很干净:拿 Artificial Analysis Progress Index v1,对每个开放权重模型,去查<strong>第一个达到同等分数的公开闭源模型是哪天发的</strong>,两者之差就是「滞后天数」。</p><p>截至 12-03 的数字:闭源前沿 Claude Fable 5.2 <strong>368 分</strong>;开放权重最强的 Kimi K3.1 Pro <strong>337 分</strong>,这个水平 Claude Fable 5.1 早 <strong>93 天</strong>就到了(11-04 发布当天滞后 64 天);<strong>美国最强开放权重 Amazon Ergo 323 分,对应滞后 177 天——差不多半年</strong>。历史发布滞后:Llama 3.1 405B 71 天、DeepSeek-R1 130 天、Kimi K3 95 天。</p><p>对你的决策意义:<strong>如果「几个月前的前沿水平」够用,自托管 / 开放权重完全是可行解</strong>;要最新能力才必须买闭源。另外<strong>选哪个开放模型,和开不开源这个选择本身一样重要</strong>——中美开放权重第一名之间就差 3 个月。</p><p>作者自己点了两个坑:<strong>滞后是对「公开」闭源模型算的</strong>,实验室内部私有模型可能更早到;<strong>而且这是单一综合分,不代表你自己任务上的表现</strong>——上生产前拿自己的 workload 实测。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 511 分 431 评论(当日评论数最高)</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item"><div class="item-head"><strong><a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">MiniMax-M4 公布:2.74T 总参数 / 66B 激活的原生多模态 MoE,100 万 token 上下文,权重「即将」放出</a></strong> — 主打长周期编码和 agentic 任务,官方称在 GB300 上吞吐和延迟优于不少更小的开放权重模型;<strong>但现在只有技术报告,权重和许可都还没给,别急着排计划</strong>。 <code class="chip type">新发布</code></div></li><li class="item"><div class="item-head"><strong><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090" target="_blank" rel="noopener noreferrer">单张 RTX 4090 跑起未量化的 748B DeepSeek-v4.1-Flash,解码 78.76 tok/s</a></strong> — 12-03 发布,直接用官方 FP8 + MXFP4 权重不重新量化,靠 Axel Engine 把大部分权重放在系统内存:<strong>吃掉 468.1 GiB 宿主内存 + 22.7/24 GiB 显存,还要一颗 EPYC 9534</strong>。12.8 万 token 的长上下文场景首 token 要等 196.9 秒。<strong>引擎未开源,目前只是个证明点。</strong> <code class="chip type">观点</code></div></li><li class="item"><div class="item-head"><strong><a href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener noreferrer">Black Forest Labs 发布 FLUX 3.1 Image:fast 档 $0.015 / quality 档 $0.030 每张(1 MP,含输入图)</a></strong> — 12-03 起 API 和 Image Studio 可用,1 MP 文生图 2.7~3.2 秒、编辑 4.0~4.5 秒;第三方 Elo 比 FLUX 3 上升 14 位、高于 Nano Banana 2.1。<strong>未说明是否开放权重,企业可商谈授权权重做私有微调。</strong> <code class="chip type">新发布</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>属性测试(Property-Based Testing)</strong>:你不写「输入 A 应该得到 B」,而是写「不管什么输入,这条规则都得成立」,然后让工具随机造一万组输入去撞它。</li><li><strong>开放权重(Open-Weight)</strong>:模型参数文件能下载下来自己跑,但不一定给训练数据和代码——「全开源」才是数据、代码、日志都给(比如今天的 Prelude 9B)。</li><li><strong>激活参数(Active Parameters)</strong>:MoE 模型虽然总参数几万亿,但每处理一个 token 只真正用到其中一小部分,这部分才决定推理算力开销。</li><li><strong>reflink / 文件克隆</strong>:文件系统层面的「秒复制」——两份文件先共享同一块磁盘数据,谁改了再给谁单独分配,所以复制不占额外空间。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-12-03.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
