@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-12-08</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-12-08</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 7 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:上周那个「没点名的加密弱点」被业界指向了 <strong>ECDSA P-256</strong>——Chrome 宣布 2027-03-15 起不再信任 P-256 的 CA 密钥,OpenSSH 把 <code>ssh-keygen</code> 默认密钥从 Ed25519 换成了 ECDSA P-384,这条线第一次落到了你今天就要改的配置上。</div>
+</div><nav class="daynav"><a href="2026-12-07.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(4 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(1 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(2 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item followup"><div class="item-head"><span class="fubadge">后续</span><strong><a href="https://www.int08h.com/post/how-cooked-are-your-keys/" target="_blank" rel="noopener noreferrer">P-256 被指向了——Chrome 2027-03-15 停止信任 P-256 的 CA 密钥,OpenSSH 默认密钥换成 ECDSA P-384</a></strong> — 攻击本身仍未公开,但三家基础设施已经动手改默认值。 <code class="chip type">实战</code></div><p><strong>新进展在哪</strong>:12-05 Anthropic 和 OpenAI 的联合声明<strong>明确没有点名任何算法</strong>(见 12-07 日报)。这两天各方把矛头指向了 <strong>ECDSA P-256(secp256r1)</strong>:Schneier 12-03 引述一位「可靠消息源」称 P-256 被攻破;NBC News 同日引述匿名消息源<strong>同时点到 P-256 和 Curve25519</strong>;Cloudflare 的 Matthew Prince 12-02 说这可能是「post-AI」而非「post-quantum」,把安全级别从 2^128 拉到了 2^64。<strong>全部是匿名来源,没有任何论文、没有公开攻击细节。</strong></p><p><strong>但真正值得你花时间的是已经发生的配置变更</strong>:① <strong>Chrome 12-03 公告</strong>:2027-03-15 起,证书链上任何一环(根 / 中间 / 交叉签)用 P-256 密钥的站点,访客看到整页拦截页。<strong>注意它管的是 CA 密钥不是叶子密钥</strong>——P-384 根下的 P-256 叶子没事,P-256 中间证书下的 RSA 叶子反而出事。② <strong>微软 12-04 跟进</strong>,Edge 同日期对齐,Windows 从 <strong>2027-02-23</strong> 起不再信任 P-256 根证书。③ <strong>Let&#x27;s Encrypt 不受影响</strong>(ECDSA 链本来就是 P-384),但已改口推荐客户端默认 <strong>P-384 或 RSA-3072</strong>,并计划 <strong>2027 年 2 月初</strong>提供 ML-DSA 的 Merkle Tree 证书。</p><p><strong>今天就能做的三件事</strong>:查你的证书链有没有 P-256 的 CA 密钥——受影响的 CA 包括 <strong>Google Trust Services(WE1 中间证书)、ZeroSSL、SSL.com、Sectigo</strong>,统计口径是 <strong>64 家 CA、约 1.73 亿张证书、占 2026 年 11 月签发量的 27.5%</strong>;要换签就用 <code>certbot --key-type ecdsa --elliptic-curve secp384r1</code>、<code>acme.sh --keylength ec-384</code> 或 Caddy 的 <code>key_type p384</code>;SSH 侧<strong>先别急着跟</strong>(见下)。</p><p><strong>OpenSSH 这条要打折看</strong>:12-03 Damien Miller 的提交把 <code>ssh-keygen</code> 默认类型从 Ed25519(2023 年 OpenSSH 9.5 起)改成 <strong>ECDSA NIST P-384</strong>,默认 ECDSA 位数 256→384,裸跑 <code>ssh-keygen</code> 现在生成 <code>~/.ssh/id_ecdsa</code>;签名偏好顺序变成 ML-DSA-44/Ed25519 混合 → P-384 → Ed25519 → P-256。<strong>但这只在开发分支,还没有任何正式版本发布</strong>,现有 Ed25519 密钥照常可用,<strong>也没有任何公开证据表明 Ed25519 被攻破</strong>。兼容性坑:AWS EC2 密钥对和 Azure VM <strong>只接受 RSA 和 Ed25519</strong>。自动化开机配置里<strong>把密钥类型写死,别依赖当前版本的默认值</strong>。公钥体积从 87 字节涨到 211 字节(2.43 倍)。</p><div class="meta"><code class="chip">信号</code><code class="chip">承接 12-01 / 12-03 / 12-07</code><code class="chip">本周第 4 次</code><code class="chip">姊妹篇讣告《P-256, Workhorse Elliptic Curve, Dies at 29》HN 376 分 139 评论</code><code class="chip">Chrome / 微软 / Let&#x27;s Encrypt / OpenSSH 四方同期改默认值</code></div></li><li class="item"><div class="item-head"><strong><a href="https://cohere.com/blog/transcribe-2" target="_blank" rel="noopener noreferrer">Cohere 开源 Transcribe 2:2B 的语音识别模型,Apache 2.0,英文 Open ASR 榜 4.39% 词错率</a></strong> — 同时放出 450M 的 Nano 版,权重直接下。 <code class="chip type">新发布</code></div><p><strong>两个尺寸</strong>:<code>cohere-transcribe-2.0</code>(<strong>2B</strong>,conformer 编解码器,从头训)和 <code>cohere-transcribe-2.0-nano</code>(<strong>450M</strong>,约为上代 Transcribe 的四分之一大小,精度相近)。权重在 HF 的 <code>CohereLabs/cohere-transcribe-2.0</code>,<strong>Apache 2.0</strong>,可以本地跑、可以上自己的云。</p><p><strong>词错率(WER,越低越好)</strong>:英文 HF Open ASR 七数据集平均 <strong>4.39%</strong>(Nano <strong>5.22%</strong>);六种欧洲语言平均 <strong>2.55%</strong>;FLEURS 14 语种平均 <strong>2.99%</strong>;长音频英文六数据集 <strong>7.77%</strong>(Nano 8.20%)。<strong>远场多说话人的 CHiME-6 是 13.26%,阿拉伯语 19.96%——这两个场景别抱期待。</strong></p><p><strong>吞吐是真正的卖点</strong>:批处理下 Transcribe 2 超过 <strong>8,700 倍实时</strong>,Nano 超过 <strong>20,000 倍</strong>;单张 H100 上用 vLLM 服务,Nano <strong>8,120 倍</strong>、Transcribe 2 <strong>4,310 倍</strong>。支持 14 种语言(含中、日、韩、越、阿),自动语种检测,逐字 / 清洗两种转写模式,词级时间戳。</p><p><strong>接口</strong>:<code>POST https://api.cohere.com/v2/audio/transcriptions</code>,参数 <code>model</code> / <code>language=auto</code> / <code>response_format=verbose_json</code>。<strong>博客没有公布按分钟计价</strong>,只提到有限流的免费试用 key 和 Model Vault 托管部署,要报价得去问。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 253 分 88 评论</code><code class="chip">Apache 2.0 开放权重</code></div></li><li class="item"><div class="item-head"><strong><a href="https://agus.red/writeups/tcp-port-hijack/" target="_blank" rel="noopener noreferrer">CVE-2026-143532:Linux 内核 4.11 以来的 TCP 端口劫持——普通用户能把别人正在监听的端口抢过来,受害进程毫无感知</a></strong> — CVSS 3.1 <strong>7.8</strong>,<strong>无需任何特殊配置</strong>。 <code class="chip type">实战</code></div><p><strong>影响面</strong>:<strong>v4.11(2017-04-30)到 v7.4-rc3 全部版本,与配置无关</strong>。一个非特权用户 / 进程 / 沙箱应用可以接管某个端口的<strong>所有新连接</strong>;受害服务不会崩、不会重启、不会收到报错,它的客户端就这么静悄悄连到了攻击者身上。</p><p><strong>根因</strong>:bind 代码里有个性能捷径——新的 <code>SO_REUSEPORT</code> socket 如果「长得像」缓存里那个,就跳过冲突检查。而这个比较<strong>只看地址,忽略了绑定网卡(<code>SO_BINDTODEVICE</code>)和 IPv6-only 模式(<code>IPV6_V6ONLY</code>)</strong>。</p><p><strong>触发条件</strong>:受害者监听 <code>0.0.0.0</code> <strong>且没有同时监听 IPv6</strong>;攻击者先绑一个 IPv6-only socket,再绑一个双栈 socket 到同端口,然后用按网卡 / 按 CPU 的 socket 抢流量。捷径只对<strong>同一用户</strong>的 socket 生效。</p><p><strong>修复</strong>:v7.4-rc4,以及 stable <strong>6.1.194 / 6.6.164 / 6.12.121 / 6.18.67 / 7.3.8</strong>。<strong>除升级内核外没有干净的缓解手段</strong>——只能限制非特权端口绑定或限定每个服务可绑的端口,都要逐机配置且可能打断现有服务。发现者 Juan Agustin Niccolini,11-06 上报、11-16 修复、12-07 分配 CVE。同日 HN 上还有另一个 <strong>21 年历史的内核 IPv6 防火墙绕过</strong>,一起排进补丁窗口。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 386 分 85 评论</code><code class="chip">同日另一条内核 IPv6 防火墙绕过 155 分 36 评论</code><code class="chip">Lobste.rs security 标签同步上榜</code></div></li><li class="item"><div class="item-head"><strong><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" rel="noopener noreferrer">MiniMax 开源 MFlashKV:把长上下文的 KV 缓存从 HBM 挪到 SSD,同容量存储成本降约 99.4%,768 并发下延迟持平全 HBM</a></strong> — C++,<strong>MIT</strong>,约 1.6k star。 <code class="chip type">工具</code></div><p><strong>99.4% 这个数字的准确口径</strong>:指的是<strong>同容量下存储介质的成本</strong>(SSD vs HBM),<strong>不是整套推理系统的总成本</strong>。文中给的每 GB 估价:HBM 约 <strong>$220</strong>、DRAM <strong>$10~34</strong>、SSD <strong>$1.25</strong>。模型权重、活跃计算数据和热缓存<strong>仍然得待在 HBM 里</strong>。</p><p><strong>机制</strong>:稀疏注意力意味着每个解码步只需要历史里很小一片,所以绝大部分 KV 在任一时刻都是「冷」的;完整历史放进<strong>远端共享 SSD 池</strong>,解码时只捞需要的部分。关键是<strong>模型与存储协同设计</strong>——MSA2 稀疏注意力提前算出 block 索引,第 N 层在算的时候就预取第 N+2 层要用的 KV 块,indexer 为此重训过;软件侧让加速器<strong>直接控制 NVMe,绕开 CPU</strong>(NVIDIA 侧走 RoCEv2,昇腾 950DT 走 AIV/UDMA)。</p><p><strong>数字</strong>:768 并发回放测试下,单 token 输出延迟中位数 <strong>14.2 ms,与全 HBM 方案持平</strong>;解码中等 SSD 读的时间占比 <strong>1.7%</strong>(推测解码基线是 23.4%);能掩盖 SSD 延迟的计算窗口约 <strong>600~1140 µs</strong>;1152 并发下共享 SSD 方案约 <strong>47.6K tokens/s</strong>,超过本地 DRAM 方案。附带好处是<strong>任意解码节点都能取任意会话的历史</strong>,不用再把请求钉在持有缓存的节点上,负载更好调。</p><p><strong>已适配华为昇腾 950DT。</strong> 这是 M4 背后的基建组件。</p><div class="meta"><code class="chip">信号</code><code class="chip">GitHub 1.6k star,12-06 更新</code><code class="chip">量子位 12-07 报道</code><code class="chip">数据均为 MiniMax 自测口径,暂无第三方复现</code></div></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item"><div class="item-head"><strong><a href="https://fig.blue/posts/they-are-vibecoding-in-the-field/" target="_blank" rel="noopener noreferrer">「他们在野外 vibecoding」:没电、不会写代码、没有技术支持的珊瑚礁保育工作者,正在用 agent 自己造软件</a></strong> — HN <strong>449 分 262 评论</strong>,作者给的两条结论直指工程师的定位。 <code class="chip type">观点</code></div><p><strong>作者在 Reef Futures 会上看到的实际用法</strong>:自建珊瑚健康追踪的标注系统;做募款和周边商店站点;把过去需要会 git 和包管理才能串起来的工具接到一起;<strong>直接让 AI 助手把某大学 GitHub 仓库里的疾病分类模型,跑在当天的潜水录像上</strong>。</p><p><strong>对你的两条结论</strong>:① <strong>去跟用户说话</strong>——「如果你不把对的东西做出来,用户会接受 AI 给他们的任何『差不多能用』的结果」。门槛消失后,你的竞争对手不再是另一家公司,而是用户自己花二十分钟糊出来的那个版本。② <strong>当那个 system of record,并且提供一个好 API</strong>——人人都能做界面了,但界面需要数据才有用;agent 会把用户导向便宜、好接的 API,<strong>而用户不会开口要「API」,他们只会要结果</strong>(比如「把天气数据叠到图上」)。</p><p><strong>要打折的地方</strong>:这是一次会议上的<strong>轶事观察</strong>,作者自己说没有任何量化数据证明这种做法有多普遍。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 449 分 262 评论</code><code class="chip">同日 HN 另有「Ask HN: Is AI &quot;Skill&quot; Irrelevant?」176 分 161 评论,两条问的是同一件事</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item"><div class="item-head"><strong><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Strata:一键装好在自己电脑上跑大模型,MIT,今日 GitHub Trending +2,852 star</a></strong> — 累计 <strong>56.3k star</strong>。桌面应用 + 终端(<code>strata launch</code>),免账号,开 OpenAI / Anthropic 兼容 API,<strong>可以直接接 Claude Code、Codex CLI、OpenCode</strong>。按硬件给了分档模型包:Qwen4-35B-A3B 的 Compact 档 11.49 GB 对应 12 GiB 显卡、Balanced 22.64 GB 对应 24 GiB、Ultra 28.08 GB 对应 32 GiB,<strong>6 GiB 显卡或 16 GiB 的 Mac 就能起步</strong>;腾讯 Hy4-Flash 按系统内存分 64~128 GiB 档;Inkling 2 Mini 最低 4 GiB 显卡。硬件覆盖 NVIDIA RTX 20~50 系、AMD RX 7000/9000(RX 6000 实验性)、Linux 上的 Intel Arc、Apple Silicon M1+、AMD Strix Halo、DGX Spark。<strong>README 没有给任何速度或基准数字</strong>,只说「内存越大越快」。注意安装脚本是 <code>curl | sh</code> 形式,先下下来读一遍再跑。 <code class="chip type">工具</code></div></li><li class="item"><div class="item-head"><strong><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitude:把 MoE 模型按冷热拆到显存 / 内存 / SSD 三层,Rust 写,Apache 2.0,今日 +1,026 star</a></strong> — 累计 <strong>11.9k star</strong>。思路和上面 Strata 的「装得下」不同,它解决的是「<strong>装不下</strong>」:稀疏 MoE 每个 token 只激活约 <strong>5%</strong> 的专家,于是显存放共享层和最热的专家、内存放次热的、<strong>SSD 放剩下全部</strong>,再<strong>预测下一步要用哪些专家并提前从 SSD→RAM→VRAM 预取</strong>;下载模型时会针对你的芯片调内核,并给每个模型配一个投机解码的 draft 模型。覆盖 Apple Silicon / NVIDIA / AMD / Intel 显卡,纯 CPU 也能跑;有桌面安装包、纯 CLI 脚本和 Docker。<strong>README 里的解码速度对比(Qwen 3.8 Flash Next、DeepSeek V4.1 Flash × Mac mini M5 Pro / RTX 3090 / DGX Spark / RTX 5090)只画在图里,正文没有给数字</strong>,要查得去 magnitude.dev/benchmarks。 <code class="chip type">工具</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>P-256(secp256r1 / prime256v1)</strong>:1997 年由 NIST 发布、至今最广泛使用的那条椭圆曲线,TLS 1.3 强制要求实现它。今天这条线的要害不是「它被破了」(没有公开证据),而是<strong>浏览器和 CA 已经按它被破了在排时间表</strong>。</li><li><strong>CA 密钥 vs 叶子密钥</strong>:证书链是「根 CA → 中间 CA → 你的站点证书(叶子)」。Chrome 这次管的是<strong>前两级的密钥</strong>——你自己的证书是不是 P-256 不重要,你上面那串 CA 是不是才重要。</li><li><strong>SO_REUSEPORT</strong>:Linux 的一个 socket 选项,允许多个进程绑同一个端口来分摊连接(nginx、Envoy 这类都在用)。今天那个 CVE 就出在内核为它做的一处快速路径优化上。</li><li><strong>WER(Word Error Rate,词错率)</strong>:语音识别的标准指标——转写结果里插入 / 删除 / 替换错误的词数除以总词数,<strong>越低越好</strong>。4% 大致是「可以直接用」,13%~20% 是「必须人工过一遍」。</li><li><strong>专家卸载(Expert Offloading)</strong>:MoE 模型每个 token 只用到一小部分「专家」子网络,所以可以只把常用的放在显存里、其余丢到内存甚至硬盘,用时再取。能不能跑得动,取决于<strong>预取能不能赶在计算需要之前把数据搬到位</strong>。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-12-07.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
