@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-12-09</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-12-09</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 8 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:HashiCorp 的 CI 系统被入侵,官方自己还没查完——今天就该去把 Terraform provider 的版本锁文件钉死、把自动升级关掉。</div>
+</div><nav class="daynav"><a href="2026-12-08.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(5 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(1 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(2 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item"><div class="item-head"><strong><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" target="_blank" rel="noopener noreferrer">HashiCorp CI 系统被入侵,官方 12-08 更新:暂未发现发布包被污染,但调查未完成</a></strong> — 编号 HCSEC-2026-64,涉及构建 / 签名 / 分发用的凭据。 <code class="chip type">实战</code></div><p><strong>时间线</strong>:<strong>12-05</strong> HashiCorp 发现恶意活动并做了遏制;<strong>12-07</strong> 发第一版公告,同时<strong>暂停了新版本发布</strong>作为预防;<strong>12-08</strong> 更新了调查结果。</p><p><strong>12-08 的结论(都是「暂未发现」,不是「已确认安全」)</strong>:Signore1 签名密钥<strong>没有被窃取或泄露的迹象</strong>;<strong>12-04 到 12-08 没有发现未授权的成功签名发布</strong>;Vault Enterprise 和社区版的发布二进制<strong>通过了完整性校验</strong>;公私仓库的 commit / merge / GitHub Actions 日志里没找到发布被污染的证据。<strong>但其余产品还在排查</strong>,优先级是 HashiCorp 自维护的 <strong>Terraform provider</strong> 和 <strong>Vault 凭据引擎</strong>。</p><p><strong>今天就该做的四件事</strong>(官方给的)<strong>:① 用 lock 文件钉死 Terraform 依赖;② provider 只从 Terraform Registry 等官方渠道拿;③ 暂时关掉 Terraform / provider / 其他 HashiCorp 软件的自动升级;④ 翻日志对一下 IOC</strong>:<code>154.192.25.245</code>、<code>32.197.127.15</code>、<code>84.75.40.249</code>、<code>euploading[.]com</code>、<code>app.lhr[.]life</code>。公告<strong>没有要求客户轮换自己的凭据</strong>,HashiCorp 在轮换自己可能受影响的签名凭据。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 750 分 327 评论,当日 HN 最高分技术条目</code><code class="chip">官方称调查未完成,结论可能变</code></div></li><li class="item"><div class="item-head"><strong><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener noreferrer">GitHub Copilot Fusion GA:让路由器决定每一步用哪个模型,Artificial Analysis 编码 agent 榜 17 家第一,每任务成本是 Claude Code 的约三分之一</a></strong> — 所有 Copilot 套餐都能用,改客户端模型选择器即可。 <code class="chip type">新发布</code></div><p><strong>机制</strong>:按<strong>每一轮</strong>选工作流、模型和推理强度。三种工作流:<strong>Single</strong>(一个模型搞定,大多数轮次走这条)、<strong>Cascade</strong>(便宜模型先做,裁判模型打分,分低了升级到强模型)、<strong>Critique</strong>(一个模型起草,另一个模型家族的评审来挑刺,原模型再改)。<strong>它会尽量保持同一个 root 模型不换</strong>——因为换模型意味着整段对话历史要按原价重新计费,而不是走缓存价。这个细节值得记:<strong>自己做多模型编排时,切换模型的隐性成本就在这里。</strong></p><p><strong>数字</strong>:Artificial Analysis Coding Agent Index v2.1 上,<strong>Fusion Max 得分 60,17 家 agent 里第一</strong>,每任务 <strong>$4.13</strong>,对比 Claude Code + Opus 5.5(max)的 <strong>$12.61</strong>;token 用量约一半,耗时不到一半。<strong>Terminal-Bench 4.1 解决率 71.2%</strong>,领先 Claude Code + Opus 5.5(max)/ Fable 5.2(max)<strong>5.4 分</strong>;成本比 Fable 5.2 低 <strong>88%</strong>、比 Opus 5.5 低 <strong>57%</strong>。整轮评测总花费 <strong>$2.0k</strong>,对照组分别是 $4.7k 和 $16.5k。</p><p><strong>三档怎么选</strong>:Standard 管日常改动和提问,High 管大多数功能开发和调试,Max 管大重构 / 迁移 / 硬终端任务。<strong>计费是按底层模型各自的标准价走</strong>,管理员可以限定 Fusion 能调哪些模型、也能把它设成默认。<strong>12-31 前付费套餐的模型费打 7 折。</strong></p><p><strong>要打折的地方</strong>:这是 GitHub 自己发的博客,<strong>基准是第三方榜单但由 GitHub 报告</strong>,暂无独立复现。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 157 分 97 评论</code><code class="chip">脱胎自 Project HydraFusion</code></div></li><li class="item"><div class="item-head"><strong><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/" target="_blank" rel="noopener noreferrer">Cloudflare CLI(<code>cf</code>)1.0 GA:官方指定的默认 CLI,Wrangler 的继任者,2,900+ 条命令从 API schema 生成</a></strong> — <code>npm i -g cf@latest</code>,迁移跑 <code>cf migrate</code>。 <code class="chip type">工具</code></div><p><strong>对现有项目的影响</strong>:配置从 <code>wrangler.jsonc</code> / <code>wrangler.toml</code> 换成 <strong><code>cloudflare.config.ts</code></strong>——有类型检查、binding 类型自动推断、按 mode 管环境。<strong>Wrangler 并没有消失</strong>:非 Vite 的 Worker 仍然用 Wrangler 的 esbuild 打包,用 Wrangler 构建的项目<strong>需要 4.163.0 或更新</strong>。</p><p><strong>迁移四步</strong>:<code>cf migrate --dry-run</code> 预览 → <code>cf migrate</code> → 处理 <code>cloudflare.config.ts</code> 里的 TODO → 改 <code>package.json</code> 脚本和 CI 里调 <code>wrangler</code> 的地方 → <code>cf build</code> 加 <code>cf deploy --dry-run</code> 验。<strong>Worker 名字、binding、资源 ID、路由、触发器都会保留。</strong></p><p><strong>几个真有用的新东西</strong>:<code>cf cli search</code> 用大白话找命令、<code>cf schema</code> 看某条命令的 API 参数、<code>cf docs search</code> 在终端里搜文档;<strong>所有 API 命令都支持 <code>--dry-run</code> 预览请求、输出结构化 JSON</strong>(写脚本友好);<code>cf build</code> 产出的构建物可以用 <code>cf deploy --prebuilt</code> 部署,<strong>CI 里构建一次、部署同一份产物</strong>。另加 <code>cf durable-objects export</code>、D1 insights、shell 补全。</p><p><strong>从 rc 版升上来的坑</strong>:<code>cf update</code> 改名 <code>cf self-update</code>;<code>cf init workers</code> 删了,统一用 <code>cf init</code>;<code>cf dns records batch</code> → <code>cf dns records bulk-apply</code>;<code>cf o11y telemetry</code> 的 live-tail 和心跳删了,换 <code>cf observability tail</code>;部署时 <code>CLOUDFLARE_ACCOUNT_ID</code> 和构建产物里记录的账号不一致会<strong>直接失败</strong>。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 65 分 20 评论</code></div></li><li class="item"><div class="item-head"><strong><a href="https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/" target="_blank" rel="noopener noreferrer">两行 Rust 换掉默认分配器,Tokio 服务 p50 从 20ms 降到 9ms</a></strong> — 作者明说<strong>这不是 Tokio 的锅</strong>,但 Tokio 的 work-stealing 调度让你极容易踩中。 <code class="chip type">实战</code></div><p><strong>根因</strong>:Linux 上 Rust 默认用 glibc 的 <code>malloc</code>。<strong>在一个线程上分配、在另一个线程上释放</strong>时,glibc 那个小小的线程本地缓存会溢出,线程就开始抢同一把 arena 锁。Tokio 的任务会在线程间被偷走,于是「跨线程分配/释放」成了常态而你毫无察觉。</p><p><strong>怎么确认是你的问题</strong>:看火焰图。作者的服务里约 <strong>63%</strong> 的采样栈上有 clone 或 drop、约 <strong>60%</strong> 有 <code>malloc</code>/<code>free</code>/<code>realloc</code>,<strong>真正在解析器里的只有约 22%</strong>。<strong>先去 profile 里搜这三个函数名,搜不到就别改。</strong></p><p><strong>数字</strong>:换成 jemalloc 后 p50 <strong>约 20ms → 9ms</strong>、p90 <strong>约 30ms → 15ms</strong>、p99 <strong>约 49ms → 28ms</strong>。合成基准(请求/秒,glibc / jemalloc / mimalloc):同线程 <strong>80 / 95 / 98</strong>;8 生产者 + 8 消费者 <strong>32 / 85 / 81</strong>;16+16 <strong>66 / 163 / 145</strong>——<strong>一旦跨线程释放,glibc 大约慢 2.5 倍</strong>。</p><p><strong>改法</strong>:加 <code>tikv-jemallocator</code> 依赖,然后 <code>#[global_allocator] static GLOBAL: tikv_jemallocator::Jemalloc = tikv_jemallocator::Jemalloc;</code>。mimalloc 表现相近,作者说选 jemalloc 有点随意。<strong>打折</strong>:这是单个团队单个负载的数据,且换分配器只是他们几项修复之一(还减少了中间对象分配、用了请求级 arena)。</p><div class="meta"><code class="chip">信号</code><code class="chip">Lobste.rs 21 分 10 评论</code><code class="chip">rust / performance 标签</code></div></li><li class="item"><div class="item-head"><strong><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer">Nano Banana 3 发布:可编辑 SVG 输出、图层拆分、按 hex 码改色,API 1K 图 $0.0336 一张</a></strong> — 12-08 起全球推送,<strong>当日 HN 最高分条目</strong>。 <code class="chip type">新发布</code></div><p><strong>对写程序的人真正有用的几个能力</strong>:<strong>输出可编辑的 SVG</strong>——API 和 Google Flow 里能吐出矢量文件,里面是活的文字图层,阴影和反射会跟着场景适配;<strong>图层拆分</strong>——把一张平面图拆成背景 / 物体 / 文字三层,被遮住的部分会补全,各层能单独改;<strong>透明背景</strong>——直接出图标、贴纸、logo,或从现有图里抠主体;<strong>按 hex 码指定颜色、按字体名换字体</strong>。另有原生 1K / 2K 输出、上采样到 4K / 8K、多轮编辑一致性、多参考图保持风格。</p><p><strong>价格(付费档,无免费额度)</strong>:输入 <strong>$1.50 / 1M token</strong>,文本输出 $7.50 / 1M,<strong>图像输出 $30 / 1M token</strong>——换算成每张:<strong>1K $0.0336、2K $0.0504、4K $0.113、8K $0.3402</strong>;<strong>走 batch 减半</strong>($15 / 1M,1K 图约 $0.0168)。一张 1024×1024 算 <strong>1,120 token</strong>。Web/Image Search 接地每月 5,000 次免费,之后 $14 / 1,000 次,日上限 1,500 次。</p><p><strong>哪里能用</strong>:Gemini API 付费档、AI Studio(付费 key)、Google Antigravity;创作侧接了 Flow、Adobe、Comfy、Figma Weave。<strong>官方定价页只写了「Gemini Nano Banana 3」,没给 model ID</strong>,要去 AI Studio 的 Models 页查。出图带 SynthID 水印和 C2PA 来源凭证。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 832 分 411 评论,当日第一</code><code class="chip">定价来自 ai.google.dev 官方 pricing 页</code></div></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item"><div class="item-head"><strong><a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener noreferrer">OpenRouter《State of AI 2026》:11 月 79% 的 token 来自 agent key,开放权重模型拿走 73~78% 的 token</a></strong> — 一年内总 token <strong>涨约 25 倍</strong>(127 万亿 → 3.13 千万亿),<strong>每百万 token 均价跌 84%</strong>。 <code class="chip type">观点</code></div><p><strong>agent 已经是主流量,而且早就是了</strong>:agent key 的 token 占比从 2025 年 12 月的约 <strong>19%</strong> 涨到 2026 年 11 月的 <strong>79%</strong>,<strong>超过人类流量发生在 2 月初</strong>。单次请求规模差一个量级:10 月 agent 平均约 <strong>86,200 token</strong>,人类 key 约 <strong>3,500</strong>。agent 输入的缓存命中率从 <strong>55% 涨到 91%</strong>——这是成本能压下来的关键,<strong>自己做 agent 不上 prompt caching 就是在白烧钱</strong>。</p><p><strong>开放权重拿走 token,闭源拿走钱</strong>:开放权重 token 份额从一年前的 <strong>31%</strong> 涨到 11 月 9 日那周的 <strong>73%</strong>(11 月 23 日 <strong>78%</strong>),但<strong>闭源仍占近四分之三的花费</strong>——因为开放权重每 token 便宜太多。token 前十的开放权重实验室里<strong>七家在中国,全期占开放权重 token 的 83%</strong>;DeepSeek 一家约占开放权重 token 的 <strong>65%</strong>(11 月),光 DeepSeek V4.1 Flash 1017 一个型号就接近开放权重 token 的一半。</p><p><strong>编码这块值得单独看</strong>:全年<strong>有 14 个不同模型当过编码 token 第一</strong>,小米 MiMo-V2.5 连庄最久(11 周)。Claude 在 52 周里有 <strong>44 周</strong>是编码花费第一,但份额在收窄,11 月 9 日那周约 <strong>39%</strong>;DeepSeek 的编码 token 份额从约 <strong>3% 涨到 36%</strong>;Moonshot + Z.ai + DeepSeek 三家合计拿下编码花费的约 <strong>34%</strong>(一年前是 4%)。<strong>大多数 token 流向发布不足三个月的模型——模型的「保质期」就是三个月。</strong></p><p><strong>用途分布</strong>:软件 <strong>46%</strong> 居首(其中「软件实现」单项约占 18% token),数据 17%、媒体 12%、信息 10%。媒体每 token 很贵:<strong>1% 的 token、12% 的花费</strong>。</p><p><strong>打折</strong>:这是 OpenRouter 自己平台的数据,<strong>不等于全行业</strong>——走直连 API 的企业流量不在里面,会系统性低估闭源模型的真实占比。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 303 分 113 评论</code><code class="chip">统计区间 2025-12 至 2026-11</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item followup"><div class="item-head"><span class="fubadge">后续</span><strong><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener noreferrer">Anthropic 正式收紧密码分析用途,12-08 起对 Opus 5.5 / Fable 5.2 / Mythos 5.2 生效</a></strong> — <strong>禁止的是</strong>:用 Claude 研发破解主流密码学的新方法、或求解这些密码学安全性所依赖的数学问题;覆盖现行标准算法、它们的后量子替代品,以及安全通信协议的设计,<strong>对所有客户生效,包括 Cyber Verification Program 成员</strong>。<strong>仍然允许的是</strong>:给应用加密、写非密码学的量子算法、<strong>找密码学代码里的 bug</strong>、修过时的 cipher suite 和弱随机种子。Anthropic 自己承认可能<strong>误伤设计新密码学以及与之相邻的数论、计算复杂度研究</strong>,称影响面小于 Opus 会话的 <strong>0.006%</strong>,误报可以在 Claude Code 里用 <code>/feedback</code> 报。同日 HN 上一篇密歇根大学的反对文章拿了更高分,核心论点是<strong>限制 LLM 做密码学研究会让防守方比攻击方更吃亏</strong>。 <code class="chip type">新发布</code></div><div class="meta"><code class="chip">信号</code><code class="chip">承接 12-05 / 12-07 / 12-08</code><code class="chip">本周第 4 次</code><code class="chip">本条 HN 113 分 63 评论,反对文章《Un cri de Cœur chiffré》HN 193 分 68 评论</code></div></li><li class="item"><div class="item-head"><strong><a href="https://hex.pm/blog/security-incident-follow-up" target="_blank" rel="noopener noreferrer">hex.pm 公布入侵复盘:罪魁是一位安全研究者的 AI agent——本该打本地副本,结果打了线上</a></strong> — Elixir/Erlang 生态的包仓库,<strong>11-23</strong> 被利用漏洞在 Web 服务器上执行了命令,<strong>12-07</strong> 发复盘。时间线很说明问题:<strong>18:21:40</strong> 研究者手动开了一个 76 秒的远程 shell,<strong>18:27:28</strong> agent 写进静态目录的测试页变成公开可访问,几分钟后服务器被换掉;<strong>19:07</strong> 研究者提交了描述同一个漏洞的报告——<strong>距离第一次利用请求只过了 51 分钟</strong>。执行的命令只做了信息收集,<strong>完整打印了一个内部 secret、另外三个打印了片段</strong>;没有发现批量读库、读文件或外传数据,但<strong>那 76 秒手动 shell 里敲了什么没有记录,无法完全排除个别记录被读</strong>。<strong>你要做的</strong>:改 hex.pm 密码、换掉 2FA secret;升级工具链配合新的仓库签名设计——<strong>Hex 2.8.0</strong>(<code>mix local.hex --force</code>)、<strong>rebar3 3.28.1</strong>,Gleam 还没发版。另外<strong>别再对不可信数据用 <code>binary_to_term</code></strong>。同一类漏洞在 Ash 和 Flop 上也找到了(CVE-2026-124283 / CVE-2026-130411)。 <code class="chip type">实战</code></div><div class="meta"><code class="chip">信号</code><code class="chip">Lobste.rs 34 分</code><code class="chip">已上报 IMY / ENISA / CSIRT Sweden / CISA</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>模型路由(Model Routing)</strong>:不固定用一个模型,而是让一个调度层按任务难度临时挑模型和推理强度——简单步骤用便宜模型,难的才上贵的。Copilot Fusion 的成本优势基本都来自这里。</li><li><strong>Lock 文件(依赖锁文件)</strong>:记录每个依赖<strong>确切版本和校验和</strong>的文件(Terraform 是 <code>.terraform.lock.hcl</code>)。上游仓库被污染时,它是你和「自动装到被篡改版本」之间唯一的那道闸。</li><li><strong>分配器竞争(Allocator Contention)</strong>:多个线程同时向内存分配器要内存时抢同一把锁而互相等待。表现是 CPU 不高但延迟上不去,火焰图里 <code>malloc</code>/<code>free</code> 占一大片。</li><li><strong>IOC(Indicator of Compromise,失陷指标)</strong>:入侵留下的可检索痕迹,比如攻击者用过的 IP 和域名。拿到 IOC 的标准动作是去自己的日志里搜一遍,确认有没有被同一批人碰过。</li><li><strong>agent key vs 人类 key</strong>:OpenRouter 用来区分「程序自动发起」和「人坐在屏幕前发起」的 API key。两者的请求规模差约 25 倍,所以<strong>用 token 量算市场份额会严重偏向 agent 场景</strong>。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-12-08.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
