@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-12-10</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-12-10</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 7 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:同一个模型换一个 agent harness,成本能差 2~3 倍而分数几乎不动——MiniMax 的技术报告和伯克利的 HarnessTax 论文今天从两个方向指向同一件事。</div>
+</div><nav class="daynav"><a href="2026-12-09.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(4 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(1 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(2 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item"><div class="item-head"><strong><a href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener noreferrer">MiniMax Code 技术报告:同一个 M4 模型下,8 个 harness 的 token 消耗差近 3 倍,分数几乎不动</a></strong> — 53 页,MIT,中英双版,12-08 放进仓库 <code>docs/</code>。 <code class="chip type">实战</code></div><p><strong>核心数字</strong>:230 道公开任务、固定同一个 M4 checkpoint,<strong>MiniMax Code 得分 57.59%、每任务 20.68M token</strong>;<strong>Claude Code 得分 58.18%、48.23M token</strong>——<strong>分差 0.59 分,token 少 57.1%</strong>。Codex 是 56.90% / 21.31M。八个 harness 里<strong>没有哪个既分更高又 token 更少</strong>。</p><p><strong>五个可以直接抄的省法(都带消融数据)</strong>:<strong>① 工具延迟加载</strong>——162 个工具的场景下,把 schema 藏到一个 BM25 搜索工具后面,输入从 46.2k 降到约 2.0k token,<strong>加权成本降 43.8%,通过率 88.5%→93.0%</strong>;<strong>② 前缀冻结</strong>——会话中途的变更写成尾部通知,别去改 system prefix,<strong>未命中缓存的输入降 95.9%,字节级相同前缀从 0% 升到 100%</strong>;<strong>③ 程序化工具调用(PTC)</strong>——让模型写一段程序批量跑循环和过滤,中间噪声不进上下文,编码任务 token 降 23%、GDPval 降 44%,请求数降 28% / 36%;<strong>④ 观测压缩</strong>——一次页面 inspect 从约 40,500 字符压到约 4,200,WebArena token 降 40% 而分数 81.0→82.9;<strong>⑤ 提前压缩</strong>——压缩触发点从上限的 0.95 调到 0.6,主请求成本降 28%、分数 0.47→0.65。</p><p><strong>另外两个结构性结论</strong>:协调器只花约 <strong>10%</strong> 的 token、worker 花 90%,<strong>把 worker 路由到 Flash 级便宜模型,总成本降 55%~77%</strong>;<strong>空载的能力也要交税</strong>——闲置 MCP 工具每次请求约 285 token,优化后约 12。Skill 的回本点是「使用次数 &gt; 创建成本 ÷ 每次省的 token」,装了不用就是纯亏。</p><p><strong>要打折的地方</strong>:<strong>这是 MiniMax 自己测自己</strong>,基线和任务集都由它挑;已有复现者报告流程能跑通但<strong>小规模下没复现出 57% 的 token 差</strong>。</p><div class="meta"><code class="chip">信号</code><code class="chip">机器之心 / 量子位今日均有报道</code><code class="chip">与 HarnessTax 论文同向</code></div></li><li class="item"><div class="item-head"><strong><a href="https://arxiv.org/abs/2612.05657" target="_blank" rel="noopener noreferrer">HarnessTax(伯克利):8 模型 × 3 harness × 4 基准,harness 对成功率影响很小、对成本影响很大</a></strong> — Ion Stoica、Matei Zaharia 等,12-03 提交,arXiv 2612.05657。 <code class="chip type">资源</code></div><p><strong>三个能直接改你配置的结论</strong>:<strong>① 同一个 Claude Fable 5,在 Terminal-Bench 4.0 上 Claude Code 的花费是 Pi 的 2.1 倍,成功率差异在统计上检测不到</strong>;<strong>② 给 Codex 开 subagent,Terminal-Bench 2.0 成本涨 3.0 倍、成功率没提升</strong>——<strong>开 subagent 之前先量一下</strong>;<strong>③ 模型跑在别家 harness 里往往一样能打、还更便宜</strong>,「自家模型配自家 harness」不是默认最优解。</p><p><strong>一个反直觉的点</strong>:只有<strong>四个工具</strong>的 Pi,在<strong>每一个</strong>基准上都落在成本-成功率的帕累托前沿上。工具多 ≠ 能力强。</p><p><strong>怎么用</strong>:把你的评估指标从「通过率」换成<strong>「每个成功任务的花费」</strong>——这两篇今天都在说同一句话。</p><div class="meta"><code class="chip">信号</code><code class="chip">与 MiniMax 报告独立得出同向结论</code><code class="chip">覆盖 SWE-bench Lite / Terminal-Bench 2.0 &amp; 4.0 / TB Science 0.1</code></div></li><li class="item"><div class="item-head"><strong><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener noreferrer">微软 12 月补丁日:1,326 个漏洞,Exchange OWA 的 0day 至今没有补丁,Azure API 管理那个 9.8 已在野利用</a></strong> — 史上第二大的一次补丁日,其中 105 个评为 critical。 <code class="chip type">实战</code></div><p><strong>两个在野利用的,先处理这两个</strong>:<strong>CVE-2026-145693</strong>——OWA 的 XSS,12-06 披露,<strong>至今无补丁</strong>。攻击者发一封邮件,受害者在 OWA 里打开就能以其身份读信发信。微软重新启用了 7 月那个 0day(CVE-2026-42897)用过的临时缓解措施——<strong>7 月之后把它撤掉的人,得逐台服务器确认现在是不是开着,它不会自己回来</strong>。副作用要提前知会:OWA 日历打印失败、部分内嵌图不显示、发布的日历可能返回 500、<code>OWACalendar.Proxy</code> 健康检查报 unhealthy。<strong>Exchange Server 2016 / 2019 不会修了</strong>,微软视其为永久易受攻击,只能迁移或另做风险控制。</p><p><strong>CVE-2026-139934</strong>——Azure API Management,<strong>CVSS 9.8,已有补丁但已被用来窃取 API 凭据</strong>。打完补丁还得<strong>轮换凭据</strong>,否则等于没打。</p><p><strong>第三个值得单独拎出来的</strong>:<strong>CVE-2026-145705</strong> 修的是 &quot;iisbleed&quot;——能从 IIS 服务器上轻松捞到 <code>web.config</code> 这类机密文件。</p><p><strong>顺序</strong>:备份 → 打补丁 → 查 Exchange 缓解是否生效 → 轮换 Azure APIM 凭据 → 打 IIS 那条。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 88 分 28 评论</code><code class="chip">Lobste.rs 同日另有一条 .NET 条目</code><code class="chip">SANS ISC 有按严重度排序的全量清单</code></div></li><li class="item"><div class="item-head"><strong><a href="https://neovim.io/news/release-0.13/" target="_blank" rel="noopener noreferrer">Neovim 0.13:内置多光标、<code>:connect</code> 远程 SSH、<code>vim.async</code> 结构化并发</a></strong> — 三样以前都得靠插件,现在进主干了。 <code class="chip type">新发布</code></div><p><strong>多光标</strong>:<code>Q</code> 或 ctrl-click 放光标,<code>zq</code> 批量放;放完之后普通 / 可视 / 插入模式的动作会在每个光标上各执行一次,<code>CTRL-L</code> 退出,<code>]C</code> 在光标间跳,<code>gQ</code> 恢复上次的一组。API 走 <code>nvim.multicursor</code> 命名空间的 extmark,<strong>插件作者可以直接在上面搭</strong>。</p><p><strong>远程</strong>:<code>:connect</code> 会自动发现本机正在跑的 Nvim 实例和 remote-ssh 主机,和 <code>:restart</code> 配合;<code>:detach!</code> 让 Nvim 在 UI 关掉后继续跑,之后 <code>:connect</code> 再接回来——<strong>远程开发不用再自己缠 tmux</strong>。</p><p><strong><code>vim.async</code></strong>:基于协程的结构化并发库,支持链式回调、等多个进程、错误处理和取消,和 <code>vim.system()</code>、<code>vim.net.request()</code> 打通,<code>Task:wait()</code> 能用 CTRL-C 打断。</p><p><strong>会动到现有配置的两处</strong>:<strong>netrw 被一个叫 <code>dir.lua</code> 的小脚本替掉了</strong>(可被插件扩展);cmdwin 重做成了普通窗口里的普通 buffer,<strong>从它跳到别的窗口不再报 E11</strong>。另有 <code>:bcd</code> 设 buffer 级工作目录、<code>&#x27;autoread&#x27;</code> 改用文件监听、内置 picker(<code>:browse</code>、<code>z=</code>)统一走 <code>vim.ui.select()</code> 所以第三方 picker 能接管。</p><div class="meta"><code class="chip">信号</code><code class="chip">Lobste.rs 今日条目</code><code class="chip">完整变更见 :help news-0.13</code></div></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item"><div class="item-head"><strong><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" target="_blank" rel="noopener noreferrer">英国 AISI 实测:开放权重的 Kimi K3.1 Pro 在新建的三个攻防靶场上和 Claude Mythos 5 打平</a></strong> — 结论一句话:<strong>2026 年 6 月的前沿攻防能力,现在是开放权重、随便下载的了</strong>。 <code class="chip type">观点</code></div><p><strong>数字</strong>:23 步的模拟企业网络靶场 &quot;Doing Life&quot;,Kimi <strong>10 次里通关 3 次</strong>、平均推进到第 20 步;Mythos 5 通关 2 次、平均第 19 步。无凭据起手的 Advanced 版,Kimi 通关 1 次,Mythos 5 最好一次到第 21 步。最难的 &quot;Zero Energy&quot;(没有预埋攻击路径)<strong>两个模型 12 次都没通</strong>。<strong>Kimi 的四次通关平均每次约 $42 的 API 费用。</strong></p><p><strong>对工程的含义</strong>:用的是<strong>标准 ReAct agent + 上下文压缩 + 普通 Kali 工具</strong>,没有专门的安全 scaffolding;Mythos 5 是关掉系统级防护跑的,<strong>Kimi 是直接用发布版、一次都没拒绝、不需要越狱也不用改权重</strong>。意思是:防守方不能再假设「高能力攻击者 = 买得起闭源 API 的人」。</p><p><strong>时间差这个数该记住</strong>:Kimi 在 Mythos 5 发布后<strong>约 4.5 个月</strong>问世、<strong>再约两周</strong>放出权重——AISI 说这落在它先前估计的<strong>开闭源差距 4~7 个月</strong>区间内。<strong>做技术选型时,「闭源领先多久」现在有了一个可引用的量级。</strong></p><p><strong>打折</strong>:靶场没有活跃防守方、也不惩罚触发告警,Doing Life 有刻意预埋的路径,没模拟云服务;每个靶场只跑 10~12 次,<strong>模型间的细微差距分辨不出来</strong>,「打平」指的是落在正常波动内。漏洞利用开发这类任务没测。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 307 分 111 评论</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item"><div class="item-head"><strong><a href="https://zed.dev/blog/gpui-own-repository" target="_blank" rel="noopener noreferrer">GPUI 搬进了自己的仓库</a></strong> — Zed 的 Rust GUI 框架从 Zed 主仓独立出来,新仓库直接往 crates.io 发版,Apache 2.0;Zed 仍然掌握核心维护和合并权,核心特性要先走讨论。官方理由是<strong>用 Rust 写原生应用的团队变多了</strong>。博客<strong>没给版本策略和发布节奏</strong>,文档在 gpui.rs。 <code class="chip type">新发布</code></div><div class="meta"><code class="chip">信号</code><code class="chip">HN 146 分 34 评论</code></div></li><li class="item"><div class="item-head"><strong><a href="https://claude.com/resources/articles/explore-artifacts" target="_blank" rel="noopener noreferrer">Anthropic 上线 Explore:artifact 的分享与再造页面</a></strong> — claude.ai 上一个浏览别人 artifact 的页面,<strong>Team / Enterprise 各有自己的私有 Explore 页</strong>(Team 默认开,Enterprise 要 owner 手动开);点「Make your own」会复制一份私有副本,再用自然语言改。<strong>几个限制值得先知道</strong>:公开页<strong>在欧盟和英国不可用</strong>;HIPAA 组织暂不可用;Ultra 套餐才能占用户名且<strong>之后不能改</strong>;Team/Enterprise 档案不能公开。<strong>副本可能带着原作者的文件和你本就能看到的已存数据</strong>,而且 Anthropic 明说<strong>没有核验 artifact 的行为</strong>——<strong>连账号前先看它能访问什么</strong>。Beta,Web 和桌面端。 <code class="chip type">新发布</code></div><div class="meta"><code class="chip">信号</code><code class="chip">HN 28 分 12 评论</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>Harness(智能体外壳)</strong>:包在模型外面那一层——系统提示、工具定义、上下文压缩策略、子任务调度。模型是发动机,harness 是变速箱和底盘;今天两份研究说的是,换个底盘油耗能差两三倍,而跑得一样快。</li><li><strong>前缀缓存与前缀冻结(Prefix Cache / Prefix Freeze)</strong>:大模型会缓存请求开头那段不变的内容按便宜价计费,但只匹配到<strong>第一个不同的字节</strong>为止。所以中途改一下 system prompt,后面全部重算按原价收——把变化写到消息尾部,就叫前缀冻结。</li><li><strong>帕累托前沿(Pareto Frontier)</strong>:在「成本」和「成功率」两个维度上,找不到任何一个方案能同时比它更便宜又更准,这个方案就在前沿上。评估 agent 时比单看通过率有用得多。</li><li><strong>Cyber Range(攻防靶场)</strong>:搭出来的、与互联网隔离的模拟企业网络,让 agent 在里面实际跑一遍渗透流程,按推进到第几步打分——比答题式的安全基准更接近真实能力。</li><li><strong>结构化并发(Structured Concurrency)</strong>:并发任务有明确的父子关系和生命周期,父任务结束时子任务一定被收走、错误会往上传、取消能级联。<code>vim.async</code> 给 Lua 插件带来的就是这个。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-12-09.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
