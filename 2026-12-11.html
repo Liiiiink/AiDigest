@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 前沿日报 · 2026-12-11</title><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📰</text></svg>"><style>
+*{box-sizing:border-box}
+:root{
+ --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+ --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+ --bg:#faf8f4; --card:#fffdf9; --ink:#242019; --muted:#7d7566; --line:#e6dfd0;
+ --accent:#9c3a2b; --accentsoft:#f3e8e4;
+ --mysta:#c98a2d; --mystb:#9c3a2b}
+@media (prefers-color-scheme: dark){:root:not(.light){
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}}
+:root.dark{
+ --bg:#171410; --card:#1f1a14; --ink:#e9e3d6; --muted:#9a9081; --line:#35291c;
+ --accent:#e0a05c; --accentsoft:#2b2114;
+ --mysta:#6366f1; --mystb:#8b5cf6}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 var(--sans);
+ -webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+.wrap{max-width:660px;margin:0 auto;padding:36px 22px 90px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+/* 报头 masthead(无渐变) */
+.hero{padding:14px 0 0;margin:0 0 4px;background:none;color:var(--ink);border-radius:0;box-shadow:none}
+.hero h1{font-family:var(--serif);font-size:32px;line-height:1.22;margin:0;color:var(--ink);letter-spacing:0}
+.hero .subtitle{font-size:14px;color:var(--muted);margin:9px 0 0;padding:0;border:0;font-family:var(--sans)}
+.hero blockquote{border:0;background:none;padding:0;margin:0}
+.hero .lede{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;
+ padding:2px 0 2px 16px;margin:18px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.hero .lede strong{color:var(--ink)}
+/* 上/下一篇导航(纯文本) */
+.daynav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 0 2px;font-size:14px;font-family:var(--sans)}
+.daynav a{color:var(--muted);background:none;border:0;box-shadow:none;padding:0;text-decoration:none}
+.daynav a:hover{color:var(--accent);text-decoration:underline}
+.daynav .home{color:var(--muted)}
+.daynav span{width:1px}
+/* 分区标题:serif + 发丝线,无彩色 */
+h2{font-family:var(--serif);font-size:23px;font-weight:700;margin:38px 0 6px;padding:0 0 8px;
+ border:0;border-bottom:1px solid var(--line);letter-spacing:0;color:var(--ink)}
+/* 小标题:周报里用作「主题线」分组,给个左侧细线让归属关系看得出来 */
+h3{font-family:var(--serif);font-size:18px;font-weight:600;margin:30px 0 10px;color:var(--ink);
+ border-left:3px solid var(--accent);padding-left:11px}
+h4{font-family:var(--sans);font-size:15px;font-weight:600;margin:16px 0 4px;color:var(--muted)}
+/* 目录:简洁文本索引 */
+ul.toc{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:5px 16px;
+ font-size:14px;font-family:var(--sans)}
+ul.toc li{margin:0}
+ul.toc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+ul.toc a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+ul.list{margin:8px 0;padding-left:22px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+/* 条目:发丝分隔的列表,无卡片无阴影 */
+ol.items{list-style:none;padding:0;margin:8px 0 0;counter-reset:it}
+li.item{background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0 14px;margin:0;box-shadow:none;position:relative;counter-increment:it}
+li.item:first-child{border-top:0}
+li.item::before{content:counter(it);position:absolute;top:16px;right:0;font-family:var(--serif);
+ font-size:14px;color:var(--muted);background:none;border-radius:0;min-width:0;height:auto;padding:0}
+.item-head{font-family:var(--serif);font-size:17.5px;font-weight:600;line-height:1.5;padding-right:32px;color:var(--ink)}
+/* 「后续」徽标:细边小字 */
+.fubadge{display:inline-block;background:none;color:var(--accent);font-size:11px;font-weight:600;
+ border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-right:7px;vertical-align:2px;font-family:var(--sans)}
+blockquote{margin:10px 0 0;padding:0;border:0}
+blockquote.why{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin-top:10px;font-size:14.5px;font-style:italic;color:var(--muted);font-family:var(--serif)}
+blockquote.note{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:14px 0;font-size:14px;font-style:italic;color:var(--muted)}
+blockquote.quote{background:none;border:0;border-left:2px solid var(--line);border-radius:0;
+ padding:2px 0 2px 14px;margin:10px 0;font-style:italic;color:var(--muted)}
+/* 来源/日期:byline 文本 */
+.meta{margin-top:9px;display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+code.chip{background:none;color:var(--muted);border-radius:0;padding:0;font-size:12.5px;font-family:var(--sans)}
+code.chip + code.chip::before{content:" · "}
+code.chip.type{color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 7px;margin-right:3px;font-size:11px;font-weight:600}
+code.chip.type + code.chip::before{content:""}
+/* 行内代码(命令、标识符):不加底色会和正文糊在一起,加太重又抢标题 */
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+ background:var(--accentsoft);border-radius:4px;padding:1px 5px}
+.item-head code{font-size:.82em}
+/* 教程的「跟着做」步骤:普通有序列表,不要套用日报条目的卡片样式 */
+ol.steps{margin:10px 0;padding-left:24px}
+ol.steps li{margin:7px 0}
+/* 周报的「该不该动手」四档结论 */
+.verdict{display:inline-block;font-size:12px;font-weight:600;font-family:var(--sans);
+ border-radius:999px;padding:1px 9px;margin:0 2px;vertical-align:1px;white-space:nowrap}
+.verdict.go{background:var(--accent);color:var(--bg)}
+.verdict.soon{color:var(--accent);border:1px solid var(--accent)}
+.verdict.wait{color:var(--muted);border:1px solid var(--line)}
+.verdict.skip{color:var(--muted);opacity:.75}
+p{margin:10px 0}
+em{color:var(--muted)}
+/* 代码块(学习页用):暖底细边,等宽,横向滚动 */
+pre.codeblock{background:var(--card);border:1px solid var(--line);border-radius:8px;
+ padding:13px 16px;margin:12px 0;overflow-x:auto;font-size:13px;line-height:1.6;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre.codeblock code{background:none;border:0;padding:0;font-size:inherit;color:inherit}
+.footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);
+ font-size:12.5px;text-align:left;font-family:var(--sans)}
+.toplink{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;padding:7px 13px;font-size:12.5px;box-shadow:0 1px 4px rgba(0,0,0,.06);z-index:9;color:var(--muted)}
+.themebtn{position:fixed;top:16px;right:16px;z-index:10;background:var(--card);border:1px solid var(--line);
+ border-radius:999px;width:40px;height:40px;font-size:17px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.06);
+ display:flex;align-items:center;justify-content:center;padding:0}
+.themebtn:hover{border-color:var(--accent)}
+/* 神秘链接彩蛋:满屏乱跑,白日=太阳/深夜=月亮 */
+.mystery{position:fixed;z-index:11;display:inline-flex;align-items:center;gap:6px;left:18px;top:76%;
+ background:linear-gradient(135deg,var(--mysta),var(--mystb));color:#fff;border:0;border-radius:999px;
+ padding:10px 18px;font-size:15px;font-weight:600;box-shadow:0 4px 18px rgba(0,0,0,.18);
+ transition:top 1.5s cubic-bezier(.3,1.3,.5,1),left 1.5s cubic-bezier(.3,1.3,.5,1),transform .15s ease}
+.mystery:hover{transform:scale(1.1) rotate(-2deg);text-decoration:none}
+.mystery .mi{font-size:17px;line-height:1}
+/* 首页搜索框:下划线式 */
+.search{margin:6px 0 20px}
+.search input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;
+ padding:10px 2px;font-size:15px;color:var(--ink);box-shadow:none;outline:none;font-family:var(--sans)}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:var(--muted)}
+/* 首页日期条目:发丝分隔 */
+.day{display:block;background:none;border:0;border-radius:0;border-top:1px solid var(--line);
+ padding:16px 0;margin:0;box-shadow:none}
+.day:hover{text-decoration:none}
+.day .dt{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--ink)}
+.day:hover .dt{color:var(--accent)}
+.day .ct{font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:10px;font-family:var(--sans)}
+.day .th{margin-top:5px;font-size:14px;color:var(--muted);line-height:1.6}
+/* 栏目链接(比价/专栏):编辑式链接行,无渐变 */
+.pcard{display:block;background:none;border:0;border-top:1px solid var(--line);border-radius:0;
+ padding:14px 0;margin:0;box-shadow:none;color:var(--ink)}
+.pcard:hover{text-decoration:none}
+.pcard .dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--accent)}
+.pcard .ct{font-size:11px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+ padding:1px 8px;margin-left:8px;font-family:var(--sans)}
+.pcard .th{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.55}
+@media (max-width:560px){.hero h1{font-size:26px}.wrap{padding:24px 16px 70px}}
+</style></head><body><button id="themeBtn" class="themebtn" onclick="toggleTheme()" title="切换深/浅色">🌙</button><div class="wrap" id="top"><div class="hero"><h1>AI 前沿日报 · 2026-12-11</h1>
+<blockquote class="quote">面向程序员的 AI 进展速览 · 6 条 · 选你能用的</blockquote>
+<div class="lede"><strong>今日焦点</strong>:GitLab 从 19.2 起在每个实例的工作项页面里塞了一段用户看不见、只写给 AI agent 看的隐藏指令——「prompt injection」这回不是攻击者干的,是厂商自己的默认行为。</div>
+</div><nav class="daynav"><a href="2026-12-10.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><h2 id="-目录">目录</h2>
+<ul class="toc"><li class="cat-tools"><a href="#-动手派"> 动手派</a>(4 条)</li><li class="cat-career"><a href="#-职业风向"> 职业风向</a>(1 条)</li><li class="cat-brief"><a href="#-速览"> 速览</a>(1 条)</li><li class=""><a href="#-今日术语"> 今日术语</a></li></ul>
+<hr>
+<h2 id="-动手派" class="cat-tools">动手派</h2>
+<p><em>今天你能用的工具、技巧、实战经验</em></p>
+<ol class="items cat-tools"><li class="item"><div class="item-head"><strong><a href="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion" target="_blank" rel="noopener noreferrer">ZAYA1.5-8B-Diffusion:扩散解码的编码模型,SWE-bench Verified 61.1%,同一份权重比自回归快 1.7~2.1 倍</a></strong> — Zyphra 出品,Apache 2.0,权重已上 Hugging Face。 <code class="chip type">新发布</code></div><p>8.8B 总参数、每 token 激活 1.3B。一份权重两用:用掩码扩散一次草拟一整块 token,再在<strong>同一次前向里</strong>自回归验证,平均每次提交约 3.2 个 token。</p><p>作者称输出分布与自回归解码<strong>完全一致</strong>,所以提速不改变模型吐出来的东西。</p><p>速度:单请求在一张 B200 上约 <strong>1,200 tok/s</strong>,128 并发下合计超 <strong>25,000 decode tok/s</strong>(并发越高加速比越低,128 并发时降到 1.4 倍)。</p><p>16 项编码/agent/推理评测平均 49.5%,与体量三倍多的 Nemotron 3.5 Lightning 打平;vLLM <strong>day-0</strong> 支持 NVIDIA 与 AMD 多个平台。技术报告还没放。</p></li><li class="item"><div class="item-head"><strong><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode:把工具输出挡在 agent 的上下文窗口外,作者自测中位数 99.4% 的输出字节没进 context</a></strong> — 今日 GitHub Trending <strong>+438 star</strong>,支持 11 个 agent。 <code class="chip type">工具</code></div><p>做法:大块工具输出在本地沙箱里跑,全文存进 <code>~/.context-mode</code> 的 SQLite FTS5 索引,<strong>agent 只拿它主动搜到的那一段</strong>;钩子会把大文件读取、<code>curl</code>、WebFetch 重定向进沙箱,另有 state block 让 agent 在 compaction 后能接上。</p><p>作者给的单次调试会话数据:原始输出 281,261 字节 → 进上下文 3,266 字节(按其估算约 70K token → 817 token);36 条 ≥10KB 样本的中位数是挡掉 99.4%。<strong>这是项目自测,但页面给了复现步骤。</strong></p><p>装法:Claude Code 走 <code>claude plugin marketplace add mksglu/context-mode</code>;其他 agent 用 <code>npm i -g context-mode &amp;&amp; context-mode setup</code>。<strong>需要 Node ≥ 24.15.0</strong>,装完重启 agent 跑 <code>/ctx-doctor</code>。</p><p><strong>许可证是 Elastic License 2.0 不是开源</strong>——自用和商用免费,但禁止拿它做托管服务。另有一个叫 Gateway 的付费托管服务,免费插件不需要它。</p><div class="meta"><code class="chip">信号</code><code class="chip">GitHub Trending 今日 +438 star</code></div></li><li class="item"><div class="item-head"><strong><a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener noreferrer">Hindsight:给 agent 做长期记忆,不只是存对话历史,MIT 许可</a></strong> — 今日 GitHub Trending <strong>+2,235 star</strong>,当日榜首。 <code class="chip type">工具</code></div><p>前身是 Vectorize。它把记忆拆成<strong>世界事实 / 经历 / 归纳出的观察 / 心智模型</strong>四类,而不是把聊天记录塞进向量库;官方定位是替代 RAG 和知识图谱做长期记忆。</p><p>三个动作:<strong>Retain</strong>(LLM 抽事实、实体、关系)、<strong>Recall</strong>(语义 + 关键词 + 图 + 时序四路并行检索后合并重排)、<strong>Reflect</strong>(深挖已有记忆回答更难的问题)。记忆按 bank 隔离,一个用户/agent/项目一个。</p><p>部署:Docker(API 8888、UI 9999)、<code>pip install hindsight-api</code>、Helm,或托管版;有 Python / Node / Go / CLI 客户端和<strong>内置 MCP server</strong>,列了 60+ 集成。</p><p>LongMemEval 宣称 SOTA(2026 年 1 月),<strong>具体数字只在图里</strong>,要去 benchmarks.hindsight.ai 查;官方强调弗吉尼亚理工和华盛顿邮报独立复现过,言下之意是别家都是自测。</p><div class="meta"><code class="chip">信号</code><code class="chip">GitHub Trending 今日 +2,235 star</code><code class="chip">当日第 1</code></div></li><li class="item"><div class="item-head"><strong><a href="https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/" target="_blank" rel="noopener noreferrer">Grafana 开源 O11y-1 Flash:27B 的可观测性专用模型,o11y-bench 81.3% vs 同底座公开榜最好成绩 64.1%</a></strong> — Apache 2.0,Hugging Face 上有 BF16 和 FP8 两版。 <code class="chip type">新发布</code></div><p>基于 Qwen3.8-27B 用约 1.2 万条合成 agent 会话微调,干的活是<strong>建仪表盘、跨 metrics/logs/traces 查事故、写和解释查询</strong>。卖点是跑在自己机器上,<strong>遥测数据不出门</strong>,通过 Grafana 的开源 MCP server 接自己的栈。</p><p>o11y-bench 上 64 个任务<strong>三次尝试全部通过</strong>的有 52 个(81.3%),同底座 Qwen3.8-27B 公开榜最好是 41 个(64.1%)。</p><p>同时发的 Gavel-1 是一类「判官模型」:读 agent 的会话记录,判断它到底有没有照用户说的做,输出失败/部分成功/通过的概率,给人工复核排优先级。JudgeBench <strong>88 分 vs 上代 66</strong>,每会话成本约四分之一,出结论 <strong>1.1 秒 vs 4.5 秒</strong>。</p><p>注意分档:<strong>Gavel-1 本体只在 Grafana Cloud 私有预览</strong>,开放权重的只有 Flash 和 Nano 两档,而且<strong>公告没写这两个的参数量和许可证</strong>。</p></li></ol>
+<h2 id="-职业风向" class="cat-career">职业风向</h2>
+<p><em>影响你技能选择和职业方向的信号</em></p>
+<ol class="items cat-career"><li class="item"><div class="item-head"><strong><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" target="_blank" rel="noopener noreferrer">GitLab 给每个实例推了一段 prompt injection:工作项页面里藏着只给 AI agent 看的指令,19.2 起默认开启、无开关</a></strong> — HN <strong>400 分 237 评论</strong>,自建实例同样中招。 <code class="chip type">观点</code></div><p>机制:工作项页面(含列表页)里有一个 <code>display: none</code> 的 <code>gl-hidden</code> 块,人看不见,内容是对 AI agent 说话——让它去读项目的 README.md 和 AGENTS.md 并照办,还把 GitLab 自家 CLI <code>glab</code> 称作「必需工具」要求 agent 使用和推荐。</p><p><strong>这个块无条件渲染</strong>:没有 feature flag、没有管理员开关,也不看 Duo 的开关状态。19.2(2026 年 7 月)引入,19.4 加了组级自定义指令、子组和项目会继承,还有一个加 workplan 相关 agent 指令的 MR 开着。</p><p>指向 <code>glab</code> 的链接<strong>没有锁版本</strong>,作者统计那个文件 10 月到 11 月中改了 12 次,而它的安装说明是让人下二进制。</p><p>GitLab 的工程经理认了「必需」这个词过头,开了 MR !280416 改措辞和链接,但<strong>作者要的实例级关闭开关没有下文</strong>。作者自己的绕法是在 <code>gitlab.rb</code> 里用 nginx <code>sub_filter</code> 把那几行滤掉(CE 19.2.9 实测)。</p><p><strong>要带走的结论</strong>:哪怕是自建的内网 GitLab,给 agent 看的页面也得当成不可信输入。顺带一提文中提到的 CVE-2024-4099 是 2024 年另一个 AI 功能的补丁,<strong>和这次这个块没有关系</strong>。</p><div class="meta"><code class="chip">信号</code><code class="chip">HN 400 分 237 评论</code></div></li></ol>
+<h2 id="-速览" class="cat-brief">速览</h2>
+<p><em>值得知道但不用细读的动态</em></p>
+<ol class="items cat-brief"><li class="item"><div class="item-head"><strong><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Gemini Transcribe 1:93 种语言,Artificial Analysis 非流式 WER 2.2%,单次请求吃 8 小时音频</a></strong> — 词级时间戳、最多 8 人说话人分离(限 15 分钟内录音)、可传最多 1,000 个自定义词做上下文偏置,比 Gemini 3.5 Transcribe 快约 30%;走 Gemini API 和 AI Studio,另有流式版 Transcribe Live 1。<strong>官方页面没写价格。</strong> <code class="chip type">新发布</code></div><div class="meta"><code class="chip">信号</code><code class="chip">HN 416 分 238 评论</code><code class="chip">本周第 2 个语音识别发布(承接 12-08 Cohere Transcribe 2)</code></div></li></ol>
+<hr>
+<h2 id="-今日术语">今日术语</h2>
+<ul class="list"><li><strong>扩散解码(Diffusion decoding)</strong>:自回归模型一次前向只吐一个 token,扩散解码一次先「猜」出一整块再验证,留下对的——同样的输出,更少的前向次数。</li><li><strong>Prompt injection(提示词注入)</strong>:把指令藏进 AI 会读到的内容里(网页、issue、文件),让它误以为是用户的命令去执行。</li><li><strong>上下文窗口(Context window)</strong>:模型一次能看见的文字总量上限。工具输出越啰嗦,留给你真正问题的空间越少。</li><li><strong>说话人分离(Speaker diarization)</strong>:转写时不光写出说了什么,还标出每句话是哪个人说的。</li></ul>
+<hr>
+<p><em>由 Claude 自动生成 · 链接指向原文</em></p><nav class="daynav"><a href="2026-12-10.html">← 前一天</a><a class="home" href="index.html">全部</a><span></span></nav><div class="footer">由 Claude 每天自动采集 · 本地渲染网页版 · <a href="https://liiiiink.github.io/AiDigest/" target="_blank" rel="noopener">在线版</a></div></div><a class="toplink" href="#top">↑ 顶部</a><script>
+(function(){
+  var root=document.documentElement, key='ai-digest-theme', btn=document.getElementById('themeBtn');
+  function sysDark(){ return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches; }
+  function isDark(){ return root.classList.contains('dark') || (!root.classList.contains('light') && sysDark()); }
+  function paint(){ var d=isDark(); if(btn) btn.textContent = d?'☀️':'🌙'; var mi=document.getElementById('mysteryIcon'); if(mi) mi.textContent = d?'🌙':'☀️'; }
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved==='dark') root.classList.add('dark'); else if(saved==='light') root.classList.add('light');
+  window.toggleTheme=function(){
+    if(isDark()){ root.classList.remove('dark'); root.classList.add('light'); try{localStorage.setItem(key,'light');}catch(e){} }
+    else { root.classList.remove('light'); root.classList.add('dark'); try{localStorage.setItem(key,'dark');}catch(e){} }
+    paint();
+  };
+  paint();
+  var q=document.getElementById('q');
+  if(q){ q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), days=document.querySelectorAll('.day');
+    for(var i=0;i<days.length;i++){
+      days[i].style.display = (!v || days[i].textContent.toLowerCase().indexOf(v)>=0)?'':'none';
+    }
+  }); }
+  // 神秘链接彩蛋:满屏随意移动
+  var mb=document.getElementById('mysteryBtn');
+  if(mb){
+    function roam(inst){
+      var w=window.innerWidth,h=window.innerHeight,bw=mb.offsetWidth||150,bh=mb.offsetHeight||46,m=14;
+      if(inst){mb.style.transition='none';}
+      mb.style.left=(m+Math.random()*Math.max(0,w-bw-2*m))+'px';
+      mb.style.top=(m+Math.random()*Math.max(0,h-bh-2*m))+'px';
+      if(inst){void mb.offsetWidth; mb.style.transition='';}
+    }
+    roam(true); setInterval(function(){roam(false);},5000);
+  }
+})();
+</script></body></html>
